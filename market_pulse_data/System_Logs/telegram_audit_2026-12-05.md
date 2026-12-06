@@ -1,0 +1,19 @@
+📊 <b>Market Sweeper AI Intelligence Report</b>
+📅 <b>Date:</b> 2026-12-05
+━━━━━━━━━━━━━━━━━━━━
+📦 <b>NSE Bhavcopies:</b>
+• Cash (SEC): ❌ Failed/Missing
+• F&O (FNO): ❌ Failed/Missing
+━━━━━━━━━━━━━━━━━━━━
+🏢 <b>Objective Action Signals (282):</b>
+
+• <b>360ONE</b> (Insider Trades): Executive Summary:  * Key Takeaway: 360 ONE WAM LIMITED&#x27;s Nomination and Remuneration Committee allotted 17,25,036 equity shares (face value Re. 1/- each) to employees exercising options under the company&#x27;s ESOP scheme.  * Material Impact: This allotment increased the company&#x27;s issued, subscribed, and paid-up share capital from Rs. 43,22,11,856 to Rs. 43,39,36,892, resulting in a corresponding dilution of existing shareholdings. * Red Flags: No red flags were identified; this is a standard corporate disclosure regarding routine employee stock option exercises.
+  └ <a href='https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f6658469-2d33-46eb-bd3c-e86443d06c7b.pdf'>📄 Source</a>
+
+• <b>ABAN</b> (Insolvency CIRP): Executive Summary:  *   Key Takeaways: Aban Offshore Limited remains under the Corporate Insolvency Resolution Process (CIRP) while its suspended Managing Director continues attempts to settle debts through revised One-Time Settlement (OTS) proposals, culminating in an NCLAT order directing the appellant to submit a final Section 12A settlement proposal to the Resolution Professional by December 24, 2026.  *   Material Impacts: The Committee of Creditors (CoC) is mandated to evaluate the upcoming settlement proposal with an open mind, independent of past rejections or the appellant&#x27;s contentious litigation history, while existing interim protections remain active until the next hearing on January 19, 2027. *   Red Flags: The tribunal explicitly highlighted the appellant&#x27;s repeated attempts to circumvent insolvency rules and maneuver debt liabilities—noting that debt dues are quoted significantly higher by creditors (₹400.23 crores to over ₹1,100 crores owed to the lead bank alone) compared to the appellant&#x27;s rejected settlement offers of ₹153.50 crores and ₹230 crores.
+  └ <a href='https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2e9afac6-f20d-4b1e-ad19-5cd2ac05d407.pdf'>📄 Source</a>
+
+• <b>ABCAPITAL</b> (Presentations & PR): Executive Summary  * Key Takeaways: Aditya Birla Capital Limited&#x27;s (ABCL) December 2026 investor presentation highlights strong financial growth and market share expansion across its core segments, including NBFC, HFC, AMC, Life Insurance (LI), and Health Insurance (HI). The company has successfully raised over ₹110 billion since 2022 to strengthen its capital base, simplified its corporate structure, and heavily integrated digital platforms and AI-driven frameworks (such as ABCD and Udyog Plus) to scale operations and improve underwriting productivity. * Material Impacts: The strategic focus on quality, profitable growth, and omnichannel architecture has yielded a 25% CAGR in consolidated profit after tax and robust AUM growth across lending and investment businesses (e.g., NBFC AUM growing at a 30% CAGR). Furthermore, proactive capital raising and equity infusions have positioned subsidiaries like ABHFL and ABCL to aggressively target ambitious mid-term metrics, such as a 25% CAGR in NBFC and a 100% combined ratio in Health Insurance. * Red Flags: No immediate financial red flags, regulatory breaches, or distress indicators are disclosed in the presentation; the document presents an entirely positive, forward-looking strategic overview with stable asset quality metrics (such as a 0.92% credit cost in Q2 FY27 for the NBFC segment).
+  └ <a href='https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ebc3259-1678-4cc0-9245-1c74039f24fc.pdf'>📄 Source</a>
+
+• <b>CRITICAL:</b> Additional alerts truncated. Review filesystem logs.

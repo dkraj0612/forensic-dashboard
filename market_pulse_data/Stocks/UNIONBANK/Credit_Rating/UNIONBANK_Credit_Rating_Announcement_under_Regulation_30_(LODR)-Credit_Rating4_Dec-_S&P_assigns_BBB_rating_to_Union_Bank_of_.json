@@ -1,0 +1,8 @@
+{
+    "ticker": "UNIONBANK",
+    "category": "Credit_Rating",
+    "extraction_date": "2026-12-05",
+    "ai_summary": "**Executive Summary**  * **Key Takeaway:** Union Bank of India (UBI) has established a $2.00 billion Medium-Term Note (MTN) program, which S&amp;P Global Ratings has assigned a long-term 'BBB' issue rating matching the bank's issuer credit rating. * **Material Impact:** The rating applies specifically to senior unsecured notes issued under the program, bolstering UBI's capacity to raise foreign currency funds internationally. * **Red Flags:** The documentation notes an explicit event-of-default clause if the Indian government's voting rights ownership in UBI falls below 50%, alongside S&amp;P's policy to withhold ratings on notes featuring principal payments linked to equity or commodity fluctuations.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=512e0f8e-9a37-4e13-a79e-a19f542142d3.pdf",
+    "file_type": "pdf"
+}

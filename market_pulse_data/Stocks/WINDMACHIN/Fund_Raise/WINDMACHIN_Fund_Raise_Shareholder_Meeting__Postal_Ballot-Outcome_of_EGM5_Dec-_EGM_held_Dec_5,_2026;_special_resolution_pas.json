@@ -1,0 +1,8 @@
+{
+    "ticker": "WINDMACHIN",
+    "category": "Fund_Raise",
+    "extraction_date": "2026-12-05",
+    "ai_summary": "Here is the executive summary based on the provided document:  **Executive Summary**  * **Key Takeaways:** The document is a corporate notice from Windsor Machines Limited regarding an upcoming general meeting to be held via Video Conferencing (VC) or Other Audio Visual Means (OAVM), detailing remote e-voting procedures and instructions for shareholder participation.  * **Material Impacts:** Shareholders are provided with guidelines to access meeting documents, cast votes electronically prior to or during the meeting, and register email addresses or update KYC details to receive meeting credentials.  * **Red Flags:** The provided text is heavily corrupted with character encoding issues (mojibake/unrecognized symbols), making it impossible to verify specific financial figures, dates, or agenda items without consulting the original, uncorrupted document.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d1d29e2-e676-4aab-b4d9-64888af12fdb.pdf",
+    "file_type": "pdf"
+}
