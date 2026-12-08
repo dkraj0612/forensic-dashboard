@@ -1,0 +1,8 @@
+{
+    "ticker": "DEEDEV",
+    "category": "Order_Book",
+    "extraction_date": "2026-12-08",
+    "ai_summary": "**Executive Summary:**  DEE Development Engineers Limited reported a healthy increase in its order book, with total closing orders rising from \u20b92,586.43 crores to \u20b92,673.82 crores for November 2026, driven by \u20b9184.50 crores in new inflows against \u20b997.11 crores in execution. Material impacts include ongoing litigation and tariff disputes involving Malwa Power and the company's Power Division before APTEL and the High Court of Punjab & Haryana, which create regulatory uncertainty regarding future power revenues. Additionally, a minor red flag is noted in the form of negative order adjustments/currency fluctuations in certain segments (such as DEE Thailand Oil & Gas and DEE India \"Others\"), alongside a disclaimer that actual Ind AS 115 revenue recognition may differ from invoiced execution amounts.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4028c8bd-4164-40d5-8c66-20fdf4605c2f.pdf",
+    "file_type": "pdf"
+}

@@ -1,0 +1,8 @@
+{
+    "ticker": "EUROTEXIND",
+    "category": "Order_Book",
+    "extraction_date": "2026-12-08",
+    "ai_summary": "**Executive Summary**  *   **Key Takeaways:** Eurotex Industries and Exports Limited submitted a clarification to BSE regarding a disclosure delay under SEBI regulations concerning a Supreme Court order dated July 24, 2026. The company maintained that the disclosure was made within five hours of receiving the signed order via email on August 3, 2026, arguing that no intentional delay or lapse occurred. *   **Material Impacts:** The underlying Supreme Court order dismissed Eurotex's civil appeal (No. 9048/2026) against the  Maharashtra State Electricity Distribution Company Limited, thereby upholding the adverse judgment passed by the Appellate Tribunal for Electricity. *   **Red Flags:** The dismissal of the appeal by the Supreme Court finalizes an unfavorable legal outcome against the company in a dispute with the state electricity distribution utility, potentially carrying unresolved financial or operational ramifications.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=11b2a1db-6234-42b8-89bd-f194bc9dae61.pdf",
+    "file_type": "pdf"
+}
