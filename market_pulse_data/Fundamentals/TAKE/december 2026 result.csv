@@ -1,5 +1,5 @@
 Ticker,Extraction_Date,About_&_Key_Points,Top_Level_Metrics,Pros_and_Cons_Summary,Quarterly_Results,Profit_Loss,Balance_Sheet,Cash_Flow,Detailed_Ratios,Four_CAGR_Boxes,Peers,Shareholding_Pattern
-TAKE,2026-12-08,"About
+TAKE,2026-12-09,"About
 Incorporated in 2000, TAKE Solutions Ltd is in the business of Life Sciences and Support Services
 [1]
 Key Points
@@ -19,7 +19,7 @@ Face Value: ₹ 1.00","PROS:
 - Company is almost debt free.
 
 CONS:
-- Stock is trading at 5.60 times its book value
+- Stock is trading at 5.50 times its book value
 - Though the company is reporting repeated profits, it is not paying out dividend
 - The company has delivered a poor sales growth of -41.2% over past five years.
 - Tax rate seems low
@@ -88,21 +88,21 @@ TTM:,119%
 [Stock Price CAGR]
 10 Years:,-21%
 5 Years:,-23%
-3 Years:,-17%
-1 Year:,-60%
+3 Years:,-18%
+1 Year:,-62%
 
 [Return on Equity]
 10 Years:,-10%
 5 Years:,-104%
 3 Years:,-47%
 Last Year:,17%","Company,Rs. CMP Current Price,P/E Price to Earning,Rs.Cr. Mar Cap Market Capitalization,Div Yld Dividend yield,Rs.Cr. NP Qtr Net Profit latest quarter,Qtr Profit Var YOY Quarterly profit growth,Rs.Cr. Sales Qtr Sales latest quarter,Qtr Sales Var YOY Quarterly sales growth,ROCE Return on capital employed
-Syngene Intl.,460,69.9,18577,0.27%,32.0,-45%,833,-9%,10%
-Indegene,700,39.6,16875,0.32%,112.0,10%,1122,40%,19%
-Vimta Labs,486,26.7,2176,0.41%,21.0,3%,112,10%,25%
-Jeevan Scienti.,103,29.1,208,0%,3.0,""4,067%"",23,87%,5%
+Syngene Intl.,453,68.8,18292,0.27%,32.0,-45%,833,-9%,10%
+Indegene,692,39.1,16677,0.31%,112.0,10%,1122,40%,19%
+Vimta Labs,486,26.6,2174,0.41%,21.0,3%,112,10%,25%
+Jeevan Scienti.,99,28.0,200,0%,3.0,""4,067%"",23,87%,5%
 Take,13,21.8,191,0%,2.0,451%,29,,19%
 Vanta Bioscience,16,5.9,12,0%,0.05,103%,1,253%,1%
-Median: 6 Co.,282,27.9,1192,0.14%,12.0,56%,71,40%,14%","Unnamed: 0,Dec 2023,Mar 2024,Jun 2024,Sep 2024,Dec 2024,Mar 2025,Jun 2025,Sep 2025,Dec 2025,Mar 2026,Jun 2026,Sep 2026
+Median: 6 Co.,276,27.3,1187,0.14%,12.0,56%,71,40%,14%","Unnamed: 0,Dec 2023,Mar 2024,Jun 2024,Sep 2024,Dec 2024,Mar 2025,Jun 2025,Sep 2025,Dec 2025,Mar 2026,Jun 2026,Sep 2026
 Promoters +,53.41%,53.41%,53.41%,53.41%,53.41%,53.41%,53.34%,5.19%,0.00%,0.00%,0.00%,0.00%
 FIIs +,0.00%,0.02%,0.00%,0.00%,0.00%,0.00%,0.00%,0.00%,0.56%,0.28%,0.20%,0.21%
 DIIs +,0.00%,0.00%,0.00%,0.00%,0.00%,0.01%,0.00%,0.00%,0.00%,0.00%,0.00%,0.00%
