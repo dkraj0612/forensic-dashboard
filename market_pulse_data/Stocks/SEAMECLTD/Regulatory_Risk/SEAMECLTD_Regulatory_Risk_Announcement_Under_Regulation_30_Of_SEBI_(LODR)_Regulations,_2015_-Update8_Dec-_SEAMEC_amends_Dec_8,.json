@@ -1,0 +1,8 @@
+{
+    "ticker": "SEAMECLTD",
+    "category": "Regulatory_Risk",
+    "extraction_date": "2026-12-09",
+    "ai_summary": "**Executive Summary:**  * **Key Takeaway:** Seamec Limited issued an amendment to a previous regulatory disclosure to correct the client name for the deployment of their vessel, \"SEAMEC III.\"  * **Material Impact:** The vessel is engaged with M/s. Larsen & Toubro Limited (L&T Energy Hydrocarbon Div) rather than the previously reported M/s. Hindustan Oil Exploration Company Limited (HOES), with all other terms remaining unchanged. * **Red Flags:** None identified; this appears to be a standard administrative correction of a clerical error in a prior filing.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f7b27594-2ad0-4b6b-8c21-0bbca77a0d91.pdf",
+    "file_type": "pdf"
+}

@@ -1,0 +1,8 @@
+{
+    "ticker": "UNIONBANK",
+    "category": "Credit_Rating",
+    "extraction_date": "2026-12-09",
+    "ai_summary": "### Executive Summary  **Key Takeaways:** CRISIL Ratings has reaffirmed Union Bank of India's Tier I (Basel III) bonds at 'CRISIL AA+/Stable' and Tier II (Basel III) bonds at 'CRISIL AAA/Stable', while withdrawing ratings on specific fully redeemed bonds totaling Rs 2,750 crore. The ratings are underpinned by an expectation of strong ongoing and distress support from the Government of India (majority stakeholder with a 74.7% stake), comfortable capitalization (overall CAR of 18.6%), and a large-scale operational footprint.  **Material Impacts:** The bank's financial profile shows continued strengthening, highlighted by a declining Gross Non-Performing Asset (GNPA) ratio of 2.4% as of September 30, 2026 (down from 2.8% in March 2026), alongside an annualized Return on Assets (RoA) improving to 1.4% for H1 fiscal 2027. Liquidity remains superior, supported by a retail deposit base and a liquidity coverage ratio (LCR) of approximately 120%.  **Red Flags:** Despite improvements, the bank continues to navigate modest underlying metrics, including average earnings profiles and historical asset quality strains, particularly within agricultural (GNPA at 6.9%) and MSME (GNPA at 3.7%) segments, which will require continued monitoring.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6cd9bb6c-dba5-4f9c-9a2c-cd6fa4830a3c.pdf",
+    "file_type": "pdf"
+}
