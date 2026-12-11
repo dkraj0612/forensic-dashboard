@@ -1,0 +1,8 @@
+{
+    "ticker": "SHAH",
+    "category": "Insider_Trades",
+    "extraction_date": "2026-12-11",
+    "ai_summary": "**Executive Summary:**  * **Key Takeaways:** Shah Metacorp Limited has received formal listing and in-principle approvals from both BSE Limited and the National Stock Exchange of India (NSE) for the issuance of 3,40,00,000 equity shares (face value Re. 1/- each, issued at Rs. 4.71/- per share). These shares were allotted to promoter Ms. Mona Shah pursuant to the conversion of previously issued preferential warrants.  * **Material Impacts:** The transaction injects capital into the company via warrant conversion and increases the promoter's equity stake, expanding the total paid-up share capital. The company must ensure strict compliance with SEBI ICDR and LODR regulations, specifically filing updated shareholding patterns and applying for trading approval within seven working days to avoid penalties. * **Red Flags:** No direct red flags or compliance breaches are noted in the document; however, standard regulatory warnings from the exchanges emphasize that approvals are contingent upon complete accuracy, and any misleading information or failure to secure depository confirmations (NSDL/CDSL) will result in the withdrawal of approvals or financial penalties.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=732c1bef-d571-403f-a063-9474963b5594.pdf",
+    "file_type": "pdf"
+}

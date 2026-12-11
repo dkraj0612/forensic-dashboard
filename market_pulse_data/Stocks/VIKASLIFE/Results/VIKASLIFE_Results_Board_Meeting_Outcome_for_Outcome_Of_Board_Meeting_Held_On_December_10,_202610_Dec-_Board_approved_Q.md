@@ -1,0 +1,2204 @@
+# VIKASLIFE - Results - Board_Meeting_Outcome_for_Outcome_Of_Board_Meeting_Held_On_December_10,_202610_Dec-_Board_approved_Q
+
+**Extraction Date:** 2026-12-11
+
+**Source URL:** [View Original Document](https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c61d9262-6b6b-4f80-8db0-6ec46ed2da3a.pdf)
+---
+
+### 🤖 AI Intelligence Summary
+> **Executive Summary**  * **Key Takeaways & Material Impacts:** For the quarter ended June 30, 2026, Vikas Lifecare Limited reported a revenue from operations of ₹8,335.40 lakhs and a net loss of ₹9.77 lakhs. The company faces severe regulatory and legal headwinds, including ongoing PMLA investigations, asset attachments by the Directorate of Enforcement (ED), and unapproved material related-party transactions. * **Red Flags & Auditor Concerns:** The statutory auditors issued a **Qualified Conclusion** accompanied by extensive concerns regarding the validity of a 51% share transfer in Ebix International Holdings Limited, ongoing money laundering prosecutions alleging the acquisition was funded via proceeds of crime, unverified business rationales for significant inter-corporate deposits, and defaults on statutory dues and loan compliance (Section 186).
+---
+
+## Page 1
+
+Vikas Lifecare Limited 
+                                                                                                                                                                                  ( A NSE / BSE Listed Company ) 
+                                                                                                                                                                                                                                               CIN    : L25111DL1995PLC073719 
+                                                                                                                                                                               Web   : www.vikaslifecarelimited.com 
+                                                                                                                                                                                                                           Email  : info@vikaslifecarelimited.com 
+                                                                                                                                                                                                                           Tel.      : +91-11-40450110 
+ 
+ 
+ 
+ 
+Regd. Office : Vikas House, 3, Arihant Nagar, Rohtak Road, Punjabi Bagh West, Delhi 110026 
+Factory I : G-83,Vigyan Nagar,RIICO Indl. Area, Shahjahanpur, Dist. Alwar, Rajasthan – 301706 
+Factory II : Plot No. 193, Revenue Survey No. 93, Baikampady, Dist. Dakshina Kannada, Mangaluru, Karnataka - 575011 
+ 
+10-12-2026 
+ 
+Listing Compliance Department 
+National Stock Exchange of India Ltd 
+Exchange Plaza, Bandra-Kurla  
+Complex, Bandra (E), Mumbai - 400051 
+ 
+ NSE Symbol: VIKASLIFE 
+ 
+Listing Compliance Department 
+BSE Limited 
+Phirozee Jeejeebhoy Towers,  
+Dalal Street, Fort, Mumbai - 400 001 
+ 
+Scrip Code: 542655 
+ 
+Sub: Outcome of Board Meeting held on December 10, 2026 
+ 
+Dear Sir/Madam,  
+ 
+Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015, we wish to inform that the Board of Directors of the Company, at its meeting held 
+today, i.e., Thursday, December 10, 2026, has, inter-alia, considered, approved, and taken on record 
+the Standalone and Consolidated Unaudited Financial Results for the quarter ended June 30, 2026, 
+along with the Limited Review Report. 
+ 
+A copy of the aforesaid results, together with the Limited Review Report, is enclosed herewith as 
+Annexure–I for reference. 
+ 
+Meeting commenced  02:00 P.M.  
+Meeting concluded 
+ 04:35 P.M. 
+Venue                           Vikas House 3 Arihant Nagar, Punjabi Bagh West, New Delhi-110026  
+ 
+Kindly take the above information on record. 
+ 
+Thanking you, 
+ 
+ 
+Yours Faithfully, 
+for Vikas Lifecare Limited 
+ 
+ 
+ 
+Sundeep Kumar Dhawan 
+Managing Director 
+DIN: 09508137 
+ 
+SUNDEEP 
+KUMAR 
+DHAWAN
+Digitally signed by SUNDEEP KUMAR DHAWAN 
+DN: c=IN, o=Personal, 
+pseudonym=ixk1rfpsmg4w857e6a3hj2zv0bdylcq9, 
+2.5.4.20=af48fcd1db1a066b870ea81c36068e9818859
+7c1ad2b0b5f5e2faa962793fdf4, postalCode=110060, 
+st=Delhi, 
+serialNumber=40e89d5db3faa1a156367aa6039e7a3f
+88b02c675a15667c6c3528cfb10afaea, cn=SUNDEEP 
+KUMAR DHAWAN 
+Date: 2026.12.10 16:41:11 +05'30'
+
+---
+
+
+## Page 2
+
+INDEPENDENT AUDITORS’ REVIEW REPORT ON THE UNAUDITED STANDALONE 
+FINANCIAL RESULTS OF VIKAS LIFECARE LIMITED FOR THE QUARTER ENDED 
+30TH JUNE 2026 PURSUANT TO REGULATION 33 OF THE SEBI (LISTING 
+OBLIGATIONS AND DISCLOSURE REQUIREMENTS) REGULATIONS, 2015, AS 
+AMENDED 
+To 
+The Board of Directors 
+Vikas Lifecare Limited 
+1. 
+We have reviewed the accompanying statement of unaudited standalone financial results of 
+M/s Vikas Lifecare Limited (“the Company”) for the quarter ended 30th June 2026 (“the 
+Statement”), attached herewith, being submitted by the Company pursuant to the requirements 
+of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 
+2015, as amended (“the Listing Regulations”). 
+2. 
+This Statement, which is the responsibility of the Company’s management and approved by 
+the Company’s Board of Directors, has been prepared in accordance with the recognition and 
+measurement principles laid down in Indian Accounting Standard 34 “Interim Financial 
+Reporting” (“Ind AS 34”), prescribed under Section 133 of the Companies Act, 2013 (“the 
+Act”) read with relevant rules issued thereunder and other accounting principles generally 
+accepted in India, and in compliance with Regulation 33 of the Listing Regulations. Our 
+responsibility is to express a conclusion on the Statement based on our review. 
+3. 
+We conducted our review of the Statement in accordance with the Standard on Review 
+Engagements (SRE) 2410, “Review of Interim Financial Information Performed by the 
+Independent Auditor of the Entity”, issued by the Institute of Chartered Accountants of India. 
+This standard requires that we plan and perform the review to obtain moderate assurance as 
+to whether the Statement is free of material misstatement. A review of interim financial 
+information consists of making inquiries, primarily of persons responsible for financial and 
+accounting matters, and applying analytical and other review procedures. A review is 
+substantially less in scope than an audit conducted in accordance with the Standards on 
+Auditing specified under Section 143(10) of the Act and consequently does not enable us to 
+obtain assurance that we would become aware of all significant matters that might be 
+identified in an audit. Accordingly, we do not express an audit opinion. 
+Basis for Qualified Conclusion 
+4. 
+Statutory dues and investment activities 
+As reported in our audit report on the standalone financial statements for the year ended 31st 
+March 2026, there were certain delays in the deposit of statutory dues by the Company. While 
+some substantial statutory dues remained outstanding, the Company continued its business 
+and investment activities, including investments in shares and granting of inter-corporate 
+deposits. We were not provided sufficient appropriate evidence with respect to the business 
+rationale of such investments and deposits and hence, in view of this, we are unable to 
+determine the impact of the said matters on the accompanying Statement. 
+5. 
+Material related party transactions 
+We draw attention to Note 9 to the Statement which states that the Company has, during the 
+quarter ended 30th June 2026, entered into related party transactions, inter alia, in the nature 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:18:16 
++05'30'
+
+---
+
+
+## Page 3
+
+of inter-corporate deposits, advance for acquisition of investments and other transactions with 
+its promoter group entities, subsidiaries including step-down subsidiaries and/or associates 
+and other parties which are considered material related party transactions in accordance with 
+the provisions of Regulation 23 of the Listing Regulations. Such transactions are also subject 
+to compliance with the applicable provisions of Section 188 of the Act and other applicable 
+provisions, if any. 
+As per the applicable provisions of the Act and Regulation 23 of the Listing Regulations, prior 
+approval of the shareholders, wherever applicable, is required for such transactions. As 
+represented to us, the Company is in the process of obtaining the requisite approvals for the 
+aforesaid transactions, including those entered into during the year ended 31st March 2026, 
+which had not been obtained up to the date of approval of this Statement. 
+Accordingly, we are unable to determine the impact, if any, of the above matter, including the 
+consequential implications arising from non-compliance with the applicable regulatory 
+requirements, if any, on the accompanying Statement. 
+Further, among the aforesaid transactions, the Company has entered into transactions with, 
+and has outstanding balances with, certain entities which are also named in the Provisional 
+Attachment Order issued by the Directorate of Enforcement referred below (refer Note 19 to 
+the Statement). In particular, subsequent to the date of the said order, the Company granted 
+further loans and advances of ₹181.24 lakhs (including interest accrued of ₹31.24 lakhs for 
+the quarter ended 30th June 2026) to IGL Genesis Technologies Limited, the balance of which 
+was ₹1,454.06 lakhs as on 5th June 2026 (date of PAO) and ₹1,635.29 lakhs as on 30th June 
+2026, being also the maximum balance outstanding during the quarter ended 30th June 2026. 
+Further, the advance of ₹4,626.66 lakhs paid to Genesis Gas Solutions Private Limited against 
+purchase of shares and assignment of loan, of which ₹2,421.76 lakhs was paid during the 
+quarter prior to the date of the PAO, remained outstanding as on 30th June 2026. Further, the 
+Company granted loans (net) of ₹265.00 lakhs to Vrindaa Advanced Materials Limited, a 
+related party, during the period 1st April 2026 to 5th June 2026, which were received back in 
+full during the period 6th June 2026 to 30th June 2026; the maximum amount outstanding 
+during the quarter was ₹1,405.00 lakhs and the balance as on 30th June 2026 is nil. The 
+Company has also received an advance against property from Vrindaa Advanced Materials 
+Limited, the balance of which was ₹40.00 lakhs as on 5th June 2026 (date of PAO) and ₹40.00 
+lakhs as on 30th June 2026, after repayment of ₹50.00 lakhs during the quarter; the maximum 
+amount outstanding during the quarter was ₹90.00 lakhs. 
+6. 
+Investment in and advance to Genesis Gas Solutions Private Limited (“GGPL”) 
+towards proposed acquisition of shares of IGL Genesis Technologies Limited (“IGTL”) 
+We draw attention to Note 13 to the Statement regarding the Company’s investment of 
+₹1,028.00 lakhs in Genesis Gas Solutions Private Limited (“GGPL”), a subsidiary, and the 
+advance of ₹4,626.66 lakhs paid to GGPL towards the proposed acquisition of shares of IGL 
+Genesis Technologies Limited and assignment of the related loan, which transaction cannot 
+be completed on account of the refusal of consent by the joint venture partner. During the 
+quarter, GGPL extended financial support, including by way of inter-corporate deposits, to a 
+related party acquired by it during the quarter, which has incurred losses, has a negative net 
+worth and has utilised such funds towards repayment of its existing borrowings. 
+The Company has not recognised any impairment of the aforesaid investment and advance. 
+We were unable to obtain sufficient appropriate evidence regarding the commercial rationale 
+of the aforesaid transactions, including the utilisation of funds, and regarding the 
+recoverability of the investment and advance, having regard to the financial position of GGPL 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:18:39 
++05'30'
+
+---
+
+
+## Page 4
+
+and of the entity to which such funds have been extended. Consequently, we are unable to 
+determine whether any adjustments to the carrying value of the aforesaid investment and 
+advance aggregating ₹5,654.66 lakhs are required and the consequential impact thereof on the 
+Statement for the quarter ended 30th June 2026. 
+7. 
+Provisional Attachment Order and Prosecution Complaint under the Prevention of 
+Money Laundering Act, 2002 
+As described in Note 18 to the Statement, the Directorate of Enforcement (“ED”) has issued 
+Provisional Attachment Order No. 16/2026 dated 5th June 2026 (“PAO”) under Section 5 of 
+the Prevention of Money Laundering Act, 2002 (“PMLA”), provisionally attaching certain 
+immovable properties of the Company, having an approximate purchase value of ₹1,333.84 
+lakhs (as per the order) and a carrying value of ₹1616.11 lakhs in the books of account as at 
+30th June 2026 , in connection with an ongoing investigation relating to the Mahadev Online 
+Book matter and other associated platforms. The said order also contains restrictions on the 
+alienation, sale, transfer, modification or creation of any lien or charge over the attached 
+properties. As explained by the management, on 18th November 2026, the Adjudicating 
+Authority under Section 8(3) of the PMLA has confirmed the attachment, and the 
+management, based on legal advice, intends to file an appeal before the Appellate Tribunal 
+under Section 26 of the PMLA. The restrictions continue to apply pending the outcome. 
+Further, subsequent to the quarter end, the ED has filed a Prosecution Complaint dated 10th 
+September 2026 (sixth supplementary prosecution complaint) before the Hon’ble Special 
+Court (PMLA), Raipur, wherein the Company, among others, has been arraigned as an accused 
+for the offence of money laundering under Section 3 of the PMLA, inter alia alleging that the 
+acquisition of Ebix Inc. was funded through proceeds of crime. 
+The management does not expect any material adverse impact of the above on the Company’s 
+financial position, the carrying value or classification of its assets and liabilities, its business 
+operations or its ability to discharge its obligations and, accordingly, in management’s view, 
+no adjustment or provision has been considered necessary in the Statement. Since the 
+attachment order has been confirmed and also the sixth supplementary prosecution complaint 
+has been filed before the Hon’ble Special Court (PMLA), Raipur, there is contingency and 
+uncertainty involved on the carrying value of the Company’s assets, its borrowing 
+arrangements and covenants, and its contingent liabilities. We are unable to determine whether 
+any adjustments or further disclosures are required in the Statement. 
+8. 
+Transfer of 51% equity shares of Ebix International Holdings Limited to the Company 
+We draw attention to Note 8 to the Statement, which describes that Eraaya Lifespaces Limited 
+(now known as Ebix Limited) (“ELL”) had acquired Ebix Inc. and its global subsidiaries 
+pursuant to Chapter 11 proceedings under the supervision of the Dallas Court, U.S. As further 
+detailed in the said note, the Company, as part of the consortium led by ELL, had contributed 
+INR 2,977.27 million (equivalent to US$ 34.83 million) towards the acquisition of Ebix Inc. 
+In terms of an addendum agreement dated 16th August 2024, the Company was entitled to 
+receive 51% equity shares of Ebix International Holdings Limited (“EIHL”), a step-down 
+subsidiary of ELL, in the event of non-repayment by ELL. Upon such non-repayment by 31st 
+January 2025, the Company invoked the arbitration clause, and the matter was settled during 
+the quarter ended 30th June 2025 through a settlement deed. Pursuant thereto, 51% equity 
+shares of EIHL have been transferred to the Company. 
+The statutory and regulatory approvals and compliances in India for such transfer, by ELL (as 
+the holding company of EIHL) and the Company (as the acquirer), are pending as on the date 
+of approval of the Statement by the Board of Directors. Further, in the Prosecution Complaint 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:18:59 
++05'30'
+
+---
+
+
+## Page 5
+
+referred to above, the ED has alleged, inter alia, that the said settlement addendum is forged 
+and back-dated and that the transfer of 51% of EIHL to the Company constitutes laundering 
+of proceeds of crime. The matter is sub judice. 
+In view of the above, we have not been able to obtain sufficient appropriate evidence, and 
+material uncertainty exists, in respect of the validity of the transfer of 51% equity shares of 
+EIHL to the Company and its consequential impact, including on the carrying value of the 
+Company’s investment in EIHL, which is subject to the outcome of the legal proceedings. 
+Consequently, as the matter is sub judice, we are unable to determine whether any adjustments 
+may be required to the Statement, including to the comparative figures, in respect of this 
+matter. 
+Further, the auditors of EIHL, in their limited review report dated 24th November 2026 on the 
+special purpose consolidated interim financial information of EIHL for the quarter ended 30th 
+June 2026, have expressed a qualified conclusion and have reported a material uncertainty 
+relating to going concern, stating that the facts and circumstances arising from the Provisional 
+Attachment Order and the proceedings under the PMLA referred to above cast significant 
+doubt on the ability of EIHL to continue as a going concern. The Company carries its 
+investment in EIHL at ₹42,841.35 lakhs as at 30th June 2026, the recoverability of which is 
+dependent upon the ability of EIHL to continue as a going concern and the outcome of the 
+legal proceedings referred to above. Accordingly, we have been unable to obtain sufficient 
+appropriate evidence regarding the recoverable amount of the Company’s investment in EIHL. 
+Pending the outcome of this matter, we are unable to determine the impairment, if any, 
+required to the carrying amount of the investment and the consequential effect on the 
+Statement. 
+Qualified Conclusion 
+9. 
+Based on our review conducted as above, except for the possible effects of the matters 
+described in the “Basis for Qualified Conclusion” paragraph above, nothing has come to our 
+attention that causes us to believe that the accompanying Statement, prepared in accordance 
+with the recognition and measurement principles laid down in the applicable Indian 
+Accounting Standards (“Ind AS”) specified under Section 133 of the Act read with relevant 
+rules issued thereunder and other accounting principles generally accepted in India, has not 
+disclosed the information required to be disclosed in terms of Regulation 33 of the Listing 
+Regulations, including the manner in which it is to be disclosed, or that it contains any material 
+misstatement. 
+Emphasis of Matter 
+10. We draw attention to the following matters: 
+(a) 
+Settlement of Debenture Transactions 
+We draw attention to Note 7 to the Statement regarding the Company’s transactions in 
+an earlier year for acquisition of debentures of Lotus Greens Constructions Private 
+Limited aggregating to ₹52.00 crore from Hallow Securities Private Limited (“HSPL”). 
+During the quarter, the Company entered into a Settlement Agreement dated 30th May 
+2026 with HSPL for full and final settlement of the aforesaid transactions, whereby the 
+parties agreed to settle the principal amount of ₹52.00 crore and an additional 
+compensation of ₹3.00 crore was agreed to be paid to the Company, which has been 
+recognised as other income in the quarter ended 30th June 2026. Up to 30th June 2026, 
+the Company has received part payments aggregating to ₹12.00 crore and the balance 
+amount of ₹43.00 crore has been presented as a financial asset as at 30th June 2026. 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:19:18 
++05'30'
+
+---
+
+
+## Page 6
+
+Based on the terms of the Settlement Agreement, receipt of part payments and 
+management’s assessment of recoverability, the aforesaid financial asset has been 
+considered recoverable and no impairment provision has been recognised in respect 
+thereof. 
+(b) 
+Loans and Investments made in non-compliance of provisions of Section 186 of 
+the Companies Act, 2013 
+We draw attention to Note 10 to the Statement relating to investments and loans made 
+by the Company which, as represented by the management, are not in compliance with 
+the provisions of Section 186(8) of the Act due to existing defaults in repayment of 
+interest in respect of certain borrowings. Based on management’s assessment, the 
+consequential impact, if any, of this matter is presently not ascertainable. 
+(c) 
+Tax Implications on Transactions Undertaken Pursuant to Settlement Agreement 
+We draw attention to Note 14 to the Statement regarding the tax implications arising 
+from the receipt by the Company of 51% equity shares of Ebix International Holdings 
+Limited during the year ended 31st March 2026, pursuant to the Settlement Agreement 
+dated 14th May 2025, in settlement of the Company’s contribution of US$ 34.83 
+million towards the acquisition of Ebix Inc. The determination of the tax implications 
+of the said transaction involves significant management judgement regarding its 
+characterisation and taxability under the applicable provisions of the Income-tax Act, 
+1961. Based on an independent expert tax opinion obtained by the Company, the 
+management is of the view that no tax liability arises in respect of the said transaction 
+and, accordingly, no provision for tax has been recognised in the Statement. The 
+ultimate outcome of the matter is presently uncertain. 
+(d) 
+Compliance under Foreign Exchange Management Act, 1999 and rules and 
+regulations made thereunder 
+We draw attention to Note 15 to the Statement regarding the Company’s overseas 
+investment arising from the acquisition of 51% equity shares of Ebix International 
+Holdings Limited pursuant to a Settlement Agreement. As described in the said note, 
+certain compliances under the Foreign Exchange Management Act, 1999 (“FEMA”) 
+and the rules and regulations framed thereunder relating to Overseas Direct Investment 
+(“ODI”), including filing of prescribed forms and returns with the Authorised Dealer 
+Bank / Reserve Bank of India, are yet to be completed by the Company. The 
+management is in the process of undertaking the necessary compliance and 
+regularisation measures, including payment of applicable Late Submission Fees and/or 
+compounding of contraventions, wherever required. Based on management’s 
+assessment, the consequential impact, if any, of this matter is presently not 
+ascertainable. 
+(e) 
+Impairment of Advance Given Towards Proposed Acquisition 
+We draw attention to Note 16 to the Statement relating to an advance of ₹5.00 crore 
+paid by the Company towards a proposed acquisition of equity shares of Abhhyam 
+Services Private Limited. As described in the said note, the proposed transaction did 
+not progress as contemplated under the Memorandum of Understanding and a dispute 
+has subsequently arisen regarding the purported transfer of shares in favour of the 
+Company. The Company has initiated legal proceedings seeking, inter alia, recovery of 
+the advance amount and other consequential reliefs, and has recognised an impairment 
+loss on the carrying amount of the advance in accordance with the requirements of 
+SACHIN SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:19:34 +05'30'
+
+---
+
+
+## Page 7
+
+Ind AS 109, Financial Instruments. The ultimate outcome of the aforesaid matter, 
+including the recoverability of amounts involved and the resolution of the related legal 
+proceedings, is presently uncertain and dependent upon the final adjudication of the 
+dispute. 
+Our conclusion is not modified in respect of the above matters. 
+Other Matter 
+11. The comparative figures for the corresponding quarter ended June 30, 2025 included in the 
+Statement are restated figures, which were reviewed by us in connection with our review of 
+the unaudited standalone financial results for the quarter and half year ended September 30, 
+2025 and quarter and nine months ended December 31, 2025, on which we had expressed an 
+unmodified conclusion vide our report dated April 21, 2026. The figures for the year ended 
+March 31, 2026 were audited by us and we had expressed a qualified opinion thereon vide our 
+report dated June 24, 2026. The figures for the quarter ended March 31, 2026 are the balancing 
+figures between the audited figures in respect of the full financial year ended March 31, 2026 
+and the published unaudited year-to-date figures up to the third quarter of that financial year. 
+Our conclusion is not modified in respect of this matter. 
+For KSMC & ASSOCIATES 
+(Chartered Accountants) 
+FRN No. 003565N 
+CA SACHIN SINGHAL 
+Partner 
+M. No: 505732 
+ 
+UDIN: 26505732EAHXMT7955 
+ 
+Place: New Delhi 
+Date: 10.12.2026 
+SACHIN SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:19:55 +05'30'
+
+---
+
+
+## Page 8
+
+30-Jun-26
+31-Mar-26
+30-Jun-25
+31-Mar-26
+Sr. No.
+Particulars
+Unaudited
+Audited
+Unaudited-
+Restated
+Audited
+1
+Revenue from Operations
+a.
+Revenue from Operations
+     8,335.40              16,584.72 
+          8,869.19              49,205.46 
+2
+Other Income
+        364.51                     21.76 
+        13,274.67              13,350.14 
+3
+Total Income (1+2)
+     8,699.91              16,606.48 
+        22,143.86              62,555.60 
+4
+EXPENSES :
+a.
+Cost of Materials Consumed
+        423.94                   593.31                24.37                1,731.23 
+b.
+Purchases of Stock-in-Trade
+     7,718.38              15,658.62 
+          8,658.90              46,077.80 
+c.
+Change in inventory stock in trade
+           (1.10)                   (49.36)               (40.33)
+                  121.15 
+d.
+Employee Benefits Expense
+           52.12                      58.98                 52.39                   218.93 
+e.
+Finance Costs
+        202.40                   151.96 
+             107.52                   564.43 
+f.
+Depreciation and Amortisation Expense
+        136.88                   143.77 
+             145.37                   585.11 
+g.
+Other Expenses
+        220.39                2,979.24 
+             424.02                5,747.59 
+Total Expenses 
+     8,753.02              19,536.52           9,372.25 
+             55,046.24 
+5
+Profit Before Exceptional Items and Tax (3-4)
+        (53.11)             (2,930.04)        12,771.62 
+               7,509.36 
+6
+Exceptional Items
+7
+Profit/ (Loss) Before Tax (5-6)
+        (53.11)             (2,930.04)        12,771.62 
+               7,509.36 
+8
+Tax Expense/(Benefits):
+i. Current Tax
+               -                            -                    7.39 
+                         - 
+ii. Deferred Tax
+        (43.34)                (604.90)
+                     -                (1,107.88)
+iii. Previous Year Income Tax
+               -                            -                        -                            - 
+Total Tax Expense (i+ii+iii)
+        (43.34)                (604.90)                 7.39              (1,107.88)
+9
+Net Profit/(Loss) from continuing operations (7-8)
+          (9.77)             (2,325.15)        12,764.23 
+               8,617.23 
+10
+Profit/(loss) from discontinued operations
+                     -   
+11
+Tax expenses of discontinued operations
+                     -   
+12
+Profit/(loss) from Discontinued operations (after tax) (10-11)
+                      -   
+13
+Profit/(loss) for the period (9+12)
+           (9.77)              (2,325.15)         12,764.23                 8,617.23 
+Other Comprehensive Income :
+A.) (i) Items that will not be reclassified to Profit and Loss
+            9.23 
+                  -27.71                11.64 
+                  (49.79)
+ (ii) income tax relating to items that will not be reclassifed to profit or loss
+-2.32
+         
+                       6.97                  (2.93)
+                    12.53 
+B) (i) items that will be reclassified to profit and loss account
+             0.23                        0.76                   1.09 
+                      2.22 
+ (ii) income tax relating to items that will be reclassifed to profit or loss
+-0.06
+         
+                     -0.19                  (0.27)                     (0.56)
+14
+Total Other Comprehensive Income
+             7.08                    (20.17)                  9.53                    (35.60)
+15
+Total comprehensive income (Comprising Profit (Loss) and Other 
+Comprehensive Income for the period) (13+14)
+           (2.69)              (2,345.31)         12,773.75                 8,581.64 
+16
+Paid up Equity Share Capital (Face Value Rs.1 each)
+   18,598.36              18,598.36         18,598.36 
+             18,598.36 
+17
+Earning per Equity Share:
+Equity shares of par value Rs 1 each 
+(EPS for three months ended periods are not annualised)
+Basic
+          (0.00)                    (0.13)                 0.69                       0.46 
+Diluted 
+          (0.00)                    (0.13)                 0.69                       0.46 
+For Vikas Lifecare Limited
+Sundeep Kumar Dhawan
+Managing director
+DIN : 09508137
+Place: New Delhi
+Date: 10-12-2026
+Three Months Ended
+Year Ended
+VIKAS LIFECARE LIMITED 
+CIN - L25111DL1995PLC073719
+REGD OFF: VIKAS HOUSE,3,ARIHANT NAGAR ROHTAK ROAD,PUNJABI BAGH WEST,DELHI-110026 PH NO: 011-40450110 EMAIL - info@vikaslifecarelimited.com
+UNAUDITED STANDALONE FINANCIAL RESULTS FOR THE QUARTER  ENDED 30TH JUNE,  2026
+SUNDEEP 
+KUMAR 
+DHAWAN
+Digitally signed by SUNDEEP KUMAR DHAWAN 
+DN: c=IN, o=Personal, 
+pseudonym=ixk1rfpsmg4w857e6a3hj2zv0bdylcq9, 
+2.5.4.20=af48fcd1db1a066b870ea81c36068e98188597c1a
+d2b0b5f5e2faa962793fdf4, postalCode=110060, st=Delhi, 
+serialNumber=40e89d5db3faa1a156367aa6039e7a3f88b0
+2c675a15667c6c3528cfb10afaea, cn=SUNDEEP KUMAR 
+DHAWAN 
+Date: 2026.12.10 16:41:51 +05'30'
+
+---
+
+
+## Page 9
+
+VIKAS LIFECARE LIMITED
+CIN: L25111DL1995PLC073719
+Information on Segment Reporting pursuant to Ind AS 108 - Operating Segments
+Operating segments:
+Trading & Manufacturing Division -Agro
+Trading & Manufacturing Division -Polymers
+Trading Division -Infrastructure
+Identification of segments: 
+Segment revenue and results
+Year Ended
+For the period 
+ended June 30th, 
+2026
+For the period 
+ended March   31st, 
+2026
+For the period ended 
+June 30th, 2025
+For the period 
+ended March 31st, 
+2026
+Domestic
+8,335.40
+                   
+16,584.72
+                 
+8,869.19
+                     
+49,205.46
+                
+Export:-
+-
+                           
+-
+                           
+-
+                             
+-
+                          
+Total
+8,335.40
+                  
+16,584.73
+                
+8,869.19
+                    
+49,205.47
+                
+2. Revenue by nature of products 
+For the period 
+ended June 30th, 
+2026
+For the period 
+ended March   31st, 
+2026
+For the period ended 
+June 30th, 2025
+For the period 
+ended March 31st, 
+2026
+(a)
+Real estate Division
+-
+                           
+-
+                           
+-
+                             
+-
+                          
+(b)
+Trading & Manufacturing Division -Polymers
+968.93
+                     
+1,040.37
+                  
+306.28
+                        
+2,726.24
+                  
+(c)
+Trading & Manufacturing Division -Agro 
+6,058.10
+                  
+13,216.71
+                
+7,546.54
+                     
+40,684.31
+                
+(d)
+Trading & Maniufacturing Division -Infrastructure 
+1,308.37
+                  
+2,327.65
+                  
+1,016.37
+                     
+5,794.92
+                  
+Total
+8,335.40
+                  
+16,584.72
+                
+8,869.19
+                    
+49,205.46
+                
+3. Segment Results before tax and interest
+For the period 
+ended June 30th, 
+2026
+For the period 
+ended March   31st, 
+2026
+For the period ended 
+June 30th, 2025
+For the period 
+ended March 31st, 
+2026
+(a)
+Real estate Division
+-
+                           
+-
+                           
+-
+                             
+-
+                          
+(b)
+Trading & Manufacturing Division -Polymers
+122.43
+                     
+99.70
+                       
+27.13
+                          
+137.47
+                     
+(c)
+Trading & Manufacturing Division -Agro 
+54.41
+                       
+428.47
+                     
+170.33
+                        
+1,206.26
+                  
+(d)
+Trading & Maniufacturing Division -Infrastructure 
+17.33
+                       
+(146.03)
+                    
+28.79
+                          
+(68.45)
+                     
+Sub Total
+194.18
+                     
+382.14
+                     
+226.25
+                       
+1,275.28
+                  
+Less: Finance Cost
+202.40
+                      
+151.96
+107.52
+                        
+564.43
+                     
+Add: Other Income
+364.51
+                      
+21.76
+                       
+13,274.67
+                   
+13,350.14
+                
+Less: Unallocated Expenses
+409.40
+                      
+3,181.99
+                  
+621.78
+                        
+6,551.63
+                  
+Profit before tax
+(53.11)
+                      
+(2,930.05)
+                 
+12,771.62
+                  
+7,509.36
+                  
+Less: Tax expenses
+(43.34)
+                      
+(604.90)
+                    
+7.39
+                            
+(1,107.88)
+                
+Net profit/(loss) for the Period
+(9.77)
+                        
+(2,325.15)
+                 
+12,764.23
+                  
+8,617.23
+                  
+4. Major Customers 
+(a)
+(b)
+(c)
+(d)
+(e)
+For Vikas Lifecare Limited
+Sundeep Kumar Dhawan
+Managing Director
+DIN:09508137
+Segment revenue and results include the respective amounts identifiable to each of the segments and amounts allocated on a reasonable basis.
+Particulars
+Particulars
+Particulars
+For the Quarter ending March 2026, the group does not have major customers as per IND-AS 108.
+For the Quarter ended June 2026 Revenue from one customers of the Segment Trading & ManufecturingDivision - Agro represented 
+approximately Rs. 985.28 Lacs of the total revenue.
+For the Quarter ended June 2025 Revenue from two customers of the Segment Trading & ManufecturingDivision - Agro represented 
+approximately Rs. 1,007.48 Lacs, and Rs. 969.73 Lacs of the total revenue.
+For the Year ended March 2026, the group does not have major customers as per IND-AS 108.
+Three months Ended
+1. Revenue by Geogrophical Location                                                                                                                                                                                                       
+ NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS FOR THE QUARTER  ENDED 30TH JUNE, 2026 
+The chief operational decision maker monitors the operating results of its business segments separately for the purpose of making decisions 
+about resource allocation and performance assessment. Segment performance is evaluated based on profit and loss of the segment and is 
+measured consistently with profit or loss in these financial statements. Operating segments have been identified on the basis of the nature of 
+products and Services.
+The expenses and income which are not directly attributable to any business segment are shown as unallocable expenditure (net of unallocable 
+income).
+The measurement principles of segments are consistent with those used in preparation of these financial statements. There are no inter-
+segment transfers.
+SUNDEEP KUMAR 
+DHAWAN
+Digitally signed by SUNDEEP KUMAR DHAWAN 
+DN: c=IN, o=Personal, pseudonym=ixk1rfpsmg4w857e6a3hj2zv0bdylcq9, 
+2.5.4.20=af48fcd1db1a066b870ea81c36068e98188597c1ad2b0b5f5e2faa962793f
+df4, postalCode=110060, st=Delhi, 
+serialNumber=40e89d5db3faa1a156367aa6039e7a3f88b02c675a15667c6c3528cf
+b10afaea, cn=SUNDEEP KUMAR DHAWAN 
+Date: 2026.12.10 16:42:17 +05'30'
+
+---
+
+
+## Page 10
+
+Page 1 of 12 
+ 
+ 
+INDEPENDENT AUDITORS’ REVIEW REPORT ON THE UNAUDITED CONSOLIDATED 
+FINANCIAL RESULTS OF VIKAS LIFECARE LIMITED FOR THE QUARTER ENDED 30TH 
+JUNE 2026 PURSUANT TO REGULATION 33 OF THE SEBI (LISTING OBLIGATIONS AND 
+DISCLOSURE REQUIREMENTS) REGULATIONS, 2015, AS AMENDED 
+To 
+The Board of Directors 
+Vikas Lifecare Limited 
+1. We have reviewed the accompanying statement of unaudited consolidated financial results of M/s 
+Vikas Lifecare Limited (“the Parent Company”) and its subsidiaries (the Parent Company and its 
+subsidiaries together referred to as “the Group”), and its share of the net profit/(loss) after tax and 
+total comprehensive income/(loss) of its associates for the quarter ended 30th June 2026 (“the 
+Statement”), attached herewith, being submitted by the Parent Company pursuant to the requirements 
+of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, 
+as amended (“the Listing Regulations”). 
+2. This Statement, which is the responsibility of the Parent Company’s management and approved by 
+the Parent Company’s Board of Directors, has been prepared in accordance with the recognition and 
+measurement principles laid down in Indian Accounting Standard 34 “Interim Financial Reporting” 
+(“Ind AS 34”), prescribed under Section 133 of the Companies Act, 2013 (“the Act”) read with 
+relevant rules issued thereunder and other accounting principles generally accepted in India, and in 
+compliance with Regulation 33 of the Listing Regulations. Our responsibility is to express a 
+conclusion on the Statement based on our review. 
+3. We conducted our review of the Statement in accordance with the Standard on Review Engagements 
+(SRE) 2410, “Review of Interim Financial Information Performed by the Independent Auditor of the 
+Entity”, issued by the Institute of Chartered Accountants of India. This standard requires that we plan 
+and perform the review to obtain moderate assurance as to whether the Statement is free of material 
+misstatement. A review of interim financial information consists of making inquiries, primarily of 
+persons responsible for financial and accounting matters, and applying analytical and other review 
+procedures. A review is substantially less in scope than an audit conducted in accordance with the 
+Standards on Auditing specified under Section 143(10) of the Act and consequently does not enable 
+us to obtain assurance that we would become aware of all significant matters that might be identified 
+in an audit. Accordingly, we do not express an audit opinion. 
+We also performed procedures in accordance with the circular issued by the Securities and Exchange 
+Board of India under Regulation 33(8) of the Listing Regulations, to the extent applicable. 
+4. The Statement includes the results of the following entities: 
+(a) 
+Vikas Lifecare Limited – Parent Company 
+(b) 
+Genesis Gas Solutions Private Limited – Subsidiary 
+(c) 
+Routier Operations Consulting Private Limited (with effect from 28th April 2026) – Step-
+down Subsidiary 
+(d) 
+Vikas Sports Ventures Private Limited – Wholly Owned Subsidiary 
+(e) 
+Vikash Lifecare Investment Management LLC (incorporated outside India) – Wholly Owned 
+Subsidiary 
+(f) 
+IGL Genesis Technologies Limited – Step-down Associate 
+SACHIN 
+SINGHAL
+Digitally signed by 
+SACHIN SINGHAL 
+Date: 2026.12.10 16:21:08 
++05'30'
+
+---
+
+
+## Page 11
+
+Page 2 of 12 
+ 
+(g) 
+Ebix International Holdings Limited (“EIHL”) (incorporated outside India), along with its 
+subsidiaries, step-down subsidiaries and associate – Associate. The list of entities included in 
+the EIHL group is given in Annexure A. 
+Basis for Qualified Conclusion 
+5. Statutory dues and investment activities 
+As reported in our audit report on the consolidated financial statements for the year ended 31st March 
+2026, there were certain delays in the deposit of statutory dues by the Parent Company. While some 
+substantial statutory dues remained outstanding, the Parent Company continued its business and 
+investment activities, including investments in shares and granting of inter-corporate deposits. We 
+were not provided sufficient appropriate evidence with respect to the business rationale of such 
+investments and deposits and hence, in view of this, we are unable to determine the impact of the 
+said matters on the accompanying Statement. 
+6. Material related party transactions 
+We draw attention to Note 9 of the Statement which states that the Parent Company has, during the 
+quarter ended 30th June 2026, entered into related party transactions, inter alia, in the nature of inter-
+corporate deposits, advance for acquisition of investments and other transactions with its promoter 
+group entities, subsidiaries including step-down subsidiaries and/or associates and other parties 
+which are considered material related party transactions in accordance with the provisions of 
+Regulation 23 of the Listing Regulations. Such transactions are also subject to compliance with the 
+applicable provisions of Section 188 of the Act and other applicable provisions, if any. 
+As per the applicable provisions of the Act and Regulation 23 of the Listing Regulations, prior 
+approval of the shareholders, wherever applicable, is required for such transactions. As represented 
+to us, the Parent Company is in the process of obtaining the requisite approvals for the aforesaid 
+transactions, including those entered into during the year ended 31st March 2026, which had not 
+been obtained up to the date of approval of this Statement. 
+Accordingly, we are unable to determine the impact, if any, of the above matter, including the 
+consequential implications arising from non-compliance with the applicable regulatory 
+requirements, if any, on the accompanying Statement. 
+Further, among the aforesaid transactions, the Parent Company has entered into transactions with, 
+and has outstanding balances with, certain entities which are also named in the Provisional 
+Attachment Order issued by the Directorate of Enforcement referred below (refer Note 19 to the 
+Statement). In particular, subsequent to the date of the said order, the Parent Company granted further 
+loans and advances of ₹181.24 lakhs (includes interest accrued ₹31.24 lakhs for the quarter ended 
+30th June 2026) to IGL Genesis Technologies Limited, a step-down associate, the balance of which 
+was ₹1,454.06 lakhs as on 5th June 2026 (date of PAO) and ₹1,635.29 lakhs as on 30th June 2026, 
+being also the maximum balance outstanding during the quarter ended 30th June 2026. Further, the 
+advance of ₹4,626.66 lakhs paid by the Parent Company to Genesis Gas Solutions Private Limited, 
+a subsidiary, against purchase of shares, of which ₹2,421.76 lakhs was paid during the quarter prior 
+to the date of the PAO, remained outstanding as on 30th June 2026. Further, the Parent Company 
+granted loans (net) of ₹265.00 lakhs to Vrindaa Advanced Materials Limited, a related party, during 
+the period 1st April 2026 to 5th June 2026, which were received back in full during the period 6th 
+June 2026 to 30th June 2026; the maximum amount outstanding during the quarter was ₹1,405.00 
+lakhs and the balance as on 30th June 2026 is nil. The Parent Company has also received an advance 
+against property from Vrindaa Advanced Materials Limited, the balance of which was ₹40.00 lakhs 
+SACHIN SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:21:27 +05'30'
+
+---
+
+
+## Page 12
+
+Page 3 of 12 
+ 
+as on 5th June 2026 (date of PAO) and ₹40.00 lakhs as on 30th June 2026, after repayment of ₹50.00 
+lakhs during the quarter; the maximum amount outstanding during the quarter was ₹90.00 lakhs. 
+7. Investment in and advance to Genesis Gas Solutions Private Limited (“GGPL”) towards 
+proposed acquisition of shares of IGL Genesis Technologies Limited 
+We draw attention to Note 13 to the Statement regarding the Parent Company’s investment of 
+₹1,028.00 lakhs in GGPL, a subsidiary, and the advance of ₹4,626.66 lakhs paid to GGPL towards 
+the proposed acquisition of shares of IGL Genesis Technologies Limited and assignment of the 
+related loan, which transaction cannot be completed on account of the refusal of consent by the joint 
+venture partner. Further, on 28th April 2026, GGPL acquired a 67% equity interest in Routier 
+Operations Consulting Private Limited (“Routier”) from the group of the Group’s associate, Ebix 
+International Holdings Limited, whereupon Routier has become its subsidiary, and extended 
+financial support of ₹2,426.49 lakhs to Routier, which has incurred losses, has a negative net worth 
+and has utilised such funds towards repayment of its existing borrowings. The aforesaid investment, 
+advance and financial support, being intra-group transactions, have been eliminated on 
+consolidation, and goodwill of ₹147.29 lakhs recognized initially on consolidation of GGPL is 
+continued to be carried forward in the Statement as at 30th June 2026. 
+ 
+The Group has not recognised any impairment of the aforesaid goodwill. We were unable to obtain 
+sufficient appropriate evidence regarding the commercial rationale of the aforesaid transactions, 
+including the utilisation of funds, and regarding the recoverability of the goodwill, having regard to 
+the financial position of GGPL and Routier. Consequently, we are unable to determine whether any 
+adjustments to the carrying value of the aforesaid goodwill of ₹147.29 lakhs are required and the 
+consequential impact thereof on the Statement for the quarter ended 30th June 2026. Further, the 
+interim financial information of GGPL, including that of its subsidiary, Routier, and its share of loss 
+of its associate, IGL Genesis Technologies Limited, which reflects total revenues of ₹Nil and total 
+net loss after tax of ₹2,373.29 lakhs  for the quarter ended 30th June 2026 (before giving effect to 
+consolidation adjustments), including an impairment loss of ₹2,158.34 lakhs on goodwill recognised 
+by GGPL on its acquisition of Routier, which has been reversed in the Statement to the extent of 
+₹1,418.62 lakhs (refer paragraph 13(b) below), has not been reviewed by us or by any other auditor 
+and has been certified by the management. The said interim financial information is material to the 
+Statement and, in the absence of such review, we have been unable to obtain sufficient appropriate 
+evidence in respect of the amounts and disclosures included in the Statement in respect of GGPL and 
+its subsidiary and associate. Consequently, we are unable to determine whether any adjustments are 
+required thereto and the consequential impact thereof on the Statement for the quarter ended 30th 
+June 2026 
+8. Provisional Attachment Order and Prosecution Complaint under the Prevention of Money 
+Laundering Act, 2002 
+As described in Note 18 to the Statement, the Directorate of Enforcement (“ED”) has issued 
+Provisional Attachment Order No. 16/2026 dated 5th June 2026 (“PAO”) under Section 5 of the 
+Prevention of Money Laundering Act, 2002 (“PMLA”), provisionally attaching certain immovable 
+properties of the Parent Company, having an approximate purchase value of ₹1,333.84 lakhs (as per 
+the order) and a carrying value of ₹1616.11 lakhs in the books of account as at 30th June 2026, in 
+connection with an ongoing investigation relating to the Mahadev Online Book matter and other 
+associated platforms. The said order also contains restrictions on the alienation, sale, transfer, 
+modification or creation of any lien or charge over the attached properties. As explained by the 
+management, on 18th November 2026, the Adjudicating Authority under Section 8(3) of the PMLA 
+has confirmed the attachment, and the management, based on legal advice, intends to file an appeal 
+before the Appellate Tribunal under Section 26 of the PMLA. The restrictions continue to apply 
+pending the outcome. 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:21:44 
++05'30'
+
+---
+
+
+## Page 13
+
+Page 4 of 12 
+ 
+Further, subsequent to the quarter end, the ED has filed a Prosecution Complaint dated 10th 
+September 2026 (sixth supplementary prosecution complaint) before the Hon’ble Special Court 
+(PMLA), Raipur, wherein the Parent Company, among others, has been arraigned as an accused for 
+the offence of money laundering under Section 3 of the PMLA, inter alia alleging that the acquisition 
+of Ebix Inc. was funded through proceeds of crime. 
+The management does not expect any material adverse impact of the above on the Group’s financial 
+position, the carrying value or classification of its assets and liabilities, its business operations or its 
+ability to discharge its obligations and, accordingly, in management’s view, no adjustment or 
+provision has been considered necessary in the Statement. Since the attachment order has been 
+confirmed and also the sixth supplementary prosecution complaint has been filed before the Hon’ble 
+Special Court (PMLA), Raipur, there is contingency and uncertainty involved on the carrying value 
+of the Group’s assets, its borrowing arrangements and covenants, and its contingent liabilities. We 
+are unable to determine whether any adjustments or further disclosures are required in the Statement. 
+9. Transfer of 51% equity shares of Ebix International Holdings Limited to the Parent Company 
+We draw attention to Note 8 to the Statement, which describes that Eraaya Lifespaces Limited (now 
+known as Ebix Limited) (“ELL”) had acquired Ebix Inc. and its global subsidiaries pursuant to 
+Chapter 11 proceedings under the supervision of the Dallas Court, U.S. As further detailed in the said 
+note, the Parent Company, as part of the consortium led by ELL, had contributed INR 2,977.27 
+million (equivalent to US$ 34.83 million) towards the acquisition of Ebix Inc. In terms of an 
+addendum agreement dated 16th August 2024, the Parent Company was entitled to receive 51% 
+equity shares of Ebix International Holdings Limited (“EIHL”), a step-down subsidiary of ELL, in 
+the event of non-repayment by ELL. Upon such non-repayment by 31st January 2025, the Parent 
+Company invoked the arbitration clause, and the matter was settled during the quarter ended 30th 
+June 2025 through a settlement deed. Pursuant thereto, 51% equity shares of EIHL have been 
+transferred to the Parent Company, and EIHL has been accounted for as an associate of the Group 
+under the equity method. 
+The statutory and regulatory approvals and compliances in India for such transfer, by ELL (as the 
+holding company of EIHL) and the Parent Company (as the acquirer), are pending as on the date of 
+approval of the Statement by the Board of Directors. Further, in the Prosecution Complaint referred 
+to above, the ED has alleged, inter alia, that the said settlement addendum is forged and back-dated 
+and that the transfer of 51% of EIHL to the Parent Company constitutes laundering of proceeds of 
+crime. The matter is sub judice. 
+In view of the above, we have not been able to obtain sufficient appropriate evidence, and material 
+uncertainty exists, in respect of the validity of the transfer of 51% equity shares of EIHL to the Parent 
+Company and its consequential impact, including on the carrying value of the Group’s investment in 
+EIHL and the Group’s share of profit/(loss) of EIHL included in the Statement, which is subject to 
+the outcome of the legal proceedings. Consequently, as the matter is sub judice, we are unable to 
+determine whether any adjustments may be required to the Statement, including to the comparative 
+figures, in respect of this matter. 
+10. Matters reported by the other auditor of the associate, Ebix International Holdings Limited 
+As stated in paragraph 13(a) below, the special purpose interim consolidated financial information 
+of EIHL, an associate of the Group, for the quarter ended 30th June 2026 has been reviewed by 
+another auditor, who, vide their report dated 24th November 2026, has expressed a qualified 
+conclusion thereon. The matters forming the basis of the said qualified conclusion, to the extent 
+relevant to the Group, are summarised below: 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:21:56 
++05'30'
+
+---
+
+
+## Page 14
+
+Page 5 of 12 
+ 
+- 
+The ED has issued a Provisional Attachment Order dated 5th June 2026 under Section 5 of the 
+PMLA to Ebix Limited (formerly Eraaya Lifespaces Limited), the ultimate holding company of 
+EIHL, provisionally attaching 74.86% of its investment in the equity shares of Ebix Inc., USA, 
+the intermediate holding company of EIHL, representing an amount of approximately ₹8,930.30 
+million, together with restrictions on the alienation, sale, transfer, modification or creation of any 
+lien or charge over the assets and investments of Ebix Inc. and its subsidiaries to the same extent. 
+The attachment has been confirmed by the Adjudicating Authority on 18th November 2026 and 
+the sixth supplementary prosecution complaint dated 10th September 2026 has been filed before 
+the Hon’ble Special Court (PMLA), Raipur. The management of Ebix Limited and Ebix Inc. 
+intends, on legal advice, to file an appeal before the Appellate Tribunal under Section 26 of the 
+PMLA, and the restrictions continue to apply pending the outcome. The other auditor has 
+reported that there is contingency and uncertainty on the carrying value of the assets of EIHL 
+and its subsidiaries, their borrowing arrangements and covenants, and their contingent liabilities, 
+and that they are unable to determine whether any adjustments or further disclosures are required. 
+ 
+- 
+During the quarter, Ebix Travels Private Limited and Ebix Technologies Limited, subsidiaries of 
+EIHL, extended inter-corporate deposits to Ebix Limited and to Advik Capital Limited (whose 
+name appears as an accused in the prosecution complaint filed by the ED), the aggregate balances 
+of which as on 30th June 2026 were ₹442.42 million and ₹548.48 million respectively. The 
+maximum balances during the quarter of the deposits extended by Ebix Travels Private Limited 
+and Ebix Technologies Limited were ₹373.06 million and ₹415.86 million respectively to Ebix 
+Limited, and ₹448.68 million and ₹399.80 million respectively to Advik Capital Limited. The 
+other auditor has reported that Ebix Travels Private Limited has substantial outstanding statutory 
+dues and negative net worth, and that the prior approval of the shareholders of its listed holding 
+company, Delphi World Money Limited, required under Regulation 23(4) of the Listing 
+Regulations, has not been obtained. Further, Ebix Corporate Services Private Limited, out of 
+funds provided by Ebix Technologies Limited, invested ₹119.60 million in the equity shares of 
+Integra Essentia Limited, an entity named in the ED’s Provisional Attachment Order, which were 
+allotted on 12th June 2026. The investing company does not have any revenue, has negative net 
+worth and has outstanding overdue statutory dues. 
+ 
+- 
+Pursuant to an arbitral award dated 30th August 2023, Ebix Technologies Limited has been 
+directed to pay ₹256.79 million along with consequential interest to the erstwhile shareholders 
+of Zillious Solutions Private Limited. The other auditor has reported that the award gives rise to 
+a present obligation requiring a provision under Ind AS 37, Provisions, Contingent Liabilities 
+and Contingent Assets, which has not been recognised, and that the consequential effect is not 
+ascertainable. 
+ 
+- 
+The other auditor has also reported material uncertainty on the validity of the transfer of 51% 
+equity shares of EIHL to the Parent Company referred to in paragraph 9 above, and has noted 
+that, based on the specified rights retained by ELL and Ebix Inc. under the settlement, ELL 
+continues to consolidate EIHL as a subsidiary, with the 51% interest held by the Parent Company 
+presented as non-controlling interest of ₹371.45 million. 
+ 
+- 
+The other auditor has further reported that the facts and circumstances described in the first sub-
+paragraph above cast significant doubt on the ability of EIHL to continue as a going concern and 
+that, although the management of EIHL has prepared its special purpose interim consolidated 
+financial information on a going concern basis, their conclusion has been modified in respect of 
+this matter. 
+SACHIN 
+SINGHAL
+Digitally signed by 
+SACHIN SINGHAL 
+Date: 2026.12.10 16:22:10 
++05'30'
+
+---
+
+
+## Page 15
+
+Page 6 of 12 
+ 
+In view of the above, we are unable to determine the consequential impact, if any, of the aforesaid 
+matters on the Group’s share of net profit/(loss) after tax and total comprehensive income/(loss) of 
+the associate and on the carrying value of the Group’s investment in the associate included in the 
+Statement. 
+Qualified Conclusion 
+11. Based on our review conducted and procedures performed as stated in paragraph 3 above and based 
+on the consideration of the review reports of the other auditors and the interim financial information 
+referred to in paragraph 13 below, except for the possible effects of the matters described in the 
+“Basis for Qualified Conclusion” paragraph above, nothing has come to our attention that causes us 
+to believe that the accompanying Statement, prepared in accordance with the recognition and 
+measurement principles laid down in the applicable Indian Accounting Standards (“Ind AS”) 
+specified under Section 133 of the Act read with relevant rules issued thereunder and other 
+accounting principles generally accepted in India, has not disclosed the information required to be 
+disclosed in terms of Regulation 33 of the Listing Regulations, including the manner in which it is 
+to be disclosed, or that it contains any material misstatement. 
+Emphasis of Matter 
+12. We draw attention to the following matters: 
+(a) 
+Settlement of Debenture Transactions 
+We draw attention to Note 7 to the Statement regarding the Parent Company’s transactions in 
+an earlier year for acquisition of debentures of Lotus Greens Constructions Private Limited 
+aggregating to ₹52.00 crore from Hallow Securities Private Limited (“HSPL”). During the 
+quarter, the Parent Company entered into a Settlement Agreement dated 30th May 2026 with 
+HSPL for full and final settlement of the aforesaid transactions, whereby the parties agreed to 
+settle the principal amount of ₹52.00 crore and an additional compensation of ₹3.00 crore was 
+agreed to be paid to the Parent Company, which has been recognised as other income in the 
+quarter ended 30th June 2026. Up to 30th June 2026, the Parent Company has received part 
+payments aggregating to ₹12.00 crore and the balance amount of ₹43.00 crore has been 
+presented as a financial asset as at 30th June 2026. Based on the terms of the Settlement 
+Agreement, receipt of part payments and management’s assessment of recoverability, the 
+aforesaid financial asset has been considered recoverable and no impairment provision has 
+been recognised in respect thereof. 
+(b) 
+Loans and Investments made in non-compliance of provisions of Section 186 of the 
+Companies Act, 2013 
+We draw attention to Note 10 to the Statement relating to investments and loans made by the 
+Parent Company which, as represented by the management, are not in compliance with the 
+provisions of Section 186(8) of the Act due to existing defaults in repayment of interest in 
+respect of certain borrowings. Based on management’s assessment, the consequential impact, 
+if any, of this matter is presently not ascertainable. 
+(c) 
+Tax Implications on Transactions Undertaken Pursuant to Settlement Agreement 
+We draw attention to Note 14 to the Statement regarding the tax implications arising from the 
+receipt by the Parent Company of 51% equity shares of Ebix International Holdings Limited 
+during the year ended 31st March 2026, pursuant to the Settlement Agreement dated 14th May 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:22:28 
++05'30'
+
+---
+
+
+## Page 16
+
+Page 7 of 12 
+ 
+2025, in settlement of the Parent Company’s contribution of US$ 34.83 million towards the 
+acquisition of Ebix Inc. The determination of the tax implications of the said transaction 
+involves significant management judgement regarding its characterisation and taxability 
+under the applicable provisions of the Income-tax Act, 1961. Based on an independent expert 
+tax opinion obtained by the Parent Company, the management is of the view that no tax 
+liability arises in respect of the said transaction and, accordingly, no provision for tax has been 
+recognised in the Statement. The ultimate outcome of the matter is presently uncertain. 
+(d) 
+Compliance under Foreign Exchange Management Act, 1999 and rules and regulations 
+made thereunder 
+We draw attention to Note 15 to the Statement regarding the Parent Company’s overseas 
+investment arising from the acquisition of 51% equity shares of Ebix International Holdings 
+Limited pursuant to a Settlement Agreement. As described in the said note, certain 
+compliances under the Foreign Exchange Management Act, 1999 (“FEMA”) and the rules and 
+regulations framed thereunder relating to Overseas Direct Investment (“ODI”), including 
+filing of prescribed forms and returns with the Authorised Dealer Bank / Reserve Bank of 
+India, are yet to be completed by the Parent Company. The management is in the process of 
+undertaking the necessary compliance and regularisation measures, including payment of 
+applicable Late Submission Fees and/or compounding of contraventions, wherever required. 
+Based on management’s assessment, the consequential impact, if any, of this matter is 
+presently not ascertainable. 
+(e) 
+Impairment of Advance Given Towards Proposed Acquisition 
+We draw attention to Note 16 to the Statement relating to an advance of ₹5.00 crore paid by 
+the Parent Company towards a proposed acquisition of equity shares of Abhhyam Services 
+Private Limited. As described in the said note, the proposed transaction did not progress as 
+contemplated under the Memorandum of Understanding and a dispute has subsequently arisen 
+regarding the purported transfer of shares in favour of the Parent Company. The Parent 
+Company has initiated legal proceedings seeking, inter alia, recovery of the advance amount 
+and other consequential reliefs, and has recognised an impairment loss on the carrying amount 
+of the advance in accordance with the requirements of Ind AS 109, Financial Instruments. The 
+ultimate outcome of the aforesaid matter, including the recoverability of amounts involved 
+and the resolution of the related legal proceedings, is presently uncertain and dependent upon 
+the final adjudication of the dispute. 
+(f) 
+Matters reported by the other auditor of the associate 
+The other auditor of EIHL, in their review report referred to in paragraph 10 above, has, in 
+addition to the matter relating to the going concern of EIHL referred to in paragraph 10 above, 
+reported a material uncertainty relating to going concern in respect of certain step-down 
+subsidiaries of EIHL, namely Ebix Vayam Technologies Private Limited, EbixCash Mobility 
+Software India Limited, Ebix Corporate Services Private Limited, Interactive Financial & 
+Trading Services Private Limited, Interactive Tradex India Private Limited and Ebix Asia 
+Holdings Inc., Mauritius, which have incurred persistent net losses during the year ended 31st 
+March 2026 and the quarter ended 30th June 2026, have negative net worth and whose current 
+liabilities exceed their current assets as on 30th June 2026. 
+The other auditor has also drawn attention to (i) the intimation dated 29th September 2026 
+issued under Section 143(12) of the Act by the previous statutory auditors to the Boards of 
+Directors of Ebix Technologies Limited, Ebix Travels Private Limited and EbixCash World 
+Money Limited, in respect of which they are unable to comment on the consequential impact; 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:22:41 
++05'30'
+
+---
+
+
+## Page 17
+
+Page 8 of 12 
+ 
+(ii) the adjudication orders of the ED imposing penalties of ₹329.07 million on Delphi World 
+Money Limited and ₹35.20 million on its Principal Officer under FEMA, stated by 
+management to be covered by indemnities from the erstwhile promoters; (iii) the suit filed by 
+Bull Value Incorporated VCC Sub-Fund concerning Ebix Travels Private Limited, the plaint 
+in which was returned by the Commercial Court for want of territorial jurisdiction vide order 
+dated 1st June 2026; and (iv) the investment of ₹354.31 million made during the year ended 
+31st March 2026 by Ebix Technologies Limited in Compulsorily Convertible Preference 
+Shares of Brij Gopal Construction Private Limited while certain statutory dues and operational 
+liabilities remain outstanding. 
+Our conclusion is not modified in respect of the above matters. 
+Other Matters 
+13. We draw attention to the following matters: 
+(a) 
+The Statement includes the Group’s share of net profit after tax of ₹3,714.48 lakhs and total 
+comprehensive income of ₹3,714.48 lakhs for the quarter ended 30th June 2026, before giving 
+effect to the consolidation adjustment referred to in sub-paragraph (b) below, in respect of one 
+associate, namely Ebix International Holdings Limited (“EIHL”), along with its subsidiaries, 
+step-down subsidiaries and associate, whose interim financial information has not been 
+reviewed by us. Such interim financial information has been reviewed by another auditor, 
+whose review report dated 24th November 2026 expresses a qualified conclusion (refer 
+paragraph 10 above) and has been furnished to us by the Parent Company’s management. Our 
+conclusion on the Statement, in so far as it relates to the amounts and disclosures included in 
+respect of the said associate, is based solely on the review report of such other auditor and the 
+procedures performed by us as stated in paragraph 3 above. 
+(b) 
+Further, in preparing the Statement, the Parent Company’s management has, in accordance 
+with paragraph 28 of Ind AS 28, Investments in Associates and Joint Ventures, eliminated 
+₹1,418.62 lakhs, being the Group’s share of the gain recognised by the EIHL group on the sale 
+of its 67% equity interest in Routier Operations Consulting Private Limited (“Routier”) to 
+GGPL, a subsidiary of the Parent Company, by a corresponding reduction in the Group’s share 
+of net profit of the said associate, which accordingly stands at ₹2,295.86 lakhs in the 
+Statement. The Parent Company’s management has also reversed, in the Statement, the 
+impairment loss of ₹2,158.34 lakhs on goodwill recognised by GGPL on its acquisition of 
+Routier, to the extent of ₹1,418.62 lakhs. These consolidation adjustments do not form part of 
+the interim financial information reviewed by the other auditor and have been considered by 
+us in our review of the Statement. 
+(c) 
+The other auditor of EIHL, in the Other Matter paragraph of their review report, has stated 
+that the special purpose interim consolidated financial information of EIHL includes the 
+interim financial information of (i) one step-down subsidiary, not reviewed by them, whose 
+interim financial information reflects total revenues of ₹96.77 million, total net loss after tax 
+of ₹119.60 million and total comprehensive loss of ₹119.60 million for the quarter ended 30th 
+June 2026, and EIHL’s share of net loss after tax of ₹1.04 million and total comprehensive 
+loss of ₹1.04 million in respect of one associate, which have been reviewed by other auditors 
+whose reports have been furnished to them; and (ii) nine subsidiaries, whose interim financial 
+information reflects total revenues of ₹447.12 million, total net loss after tax of ₹87.24 million 
+and total comprehensive loss of ₹87.24 million for the quarter ended 30th June 2026, which 
+have not been reviewed by their auditors and have been furnished to them by the management 
+of EIHL and which, according to the management of EIHL, are not material to the EIHL 
+SACHIN 
+SINGHAL
+Digitally signed by 
+SACHIN SINGHAL 
+Date: 2026.12.10 
+16:22:56 +05'30'
+
+---
+
+
+## Page 18
+
+Page 9 of 12 
+ 
+group. The conclusion of the other auditor, in so far as it relates to the amounts and disclosures 
+included in respect of these entities, is based solely on the reports of such other auditors and 
+the information certified by the management, respectively. The other auditor has also reviewed 
+the conversion adjustments made by the management of EIHL to convert the financial 
+information of its subsidiaries and step-down subsidiaries located outside India from the 
+accounting principles generally accepted in their respective countries to those generally 
+accepted in India. 
+(d) 
+The Statement includes the interim financial information of one subsidiary, namely Vikash 
+Lifecare Investment Management LLC, which has not been reviewed by us, whose interim 
+financial information reflects total revenues of ₹Nil, total net loss after tax of ₹5.43 lakhs and 
+total comprehensive loss of ₹5.43 lakhs for the quarter ended 30th June 2026, as considered 
+in the Statement. This interim financial information has been certified by the management and 
+furnished to us, and our conclusion on the Statement, in so far as it relates to the amounts and 
+disclosures included in respect of this subsidiary, is based solely on such interim financial 
+information. According to the information and explanations given to us by the management, 
+this interim financial information is not material to the Group. 
+Our conclusion on the Statement is not modified in respect of the above matters with respect to our 
+reliance on the work done and the reports of the other auditors and the financial information certified 
+by the management. 
+14. The comparative figures for the corresponding quarter ended 30th June 2025 included in the 
+Statement are restated figures, which were reviewed by us, on which we had expressed an 
+unmodified conclusion vide our report dated 21st April 2026. The figures for the year ended 31st 
+March 2026 were audited by us and we had expressed a qualified opinion thereon vide our report 
+dated 24th June 2026. The figures for the quarter ended 31st March 2026 are the balancing figures 
+between the audited figures in respect of the full financial year ended 31st March 2026 and the 
+published unaudited year-to-date figures up to the third quarter of that financial year. 
+Our conclusion is not modified in respect of this matter. 
+For KSMC & ASSOCIATES 
+(Chartered Accountants) 
+FRN No. 003565N 
+ 
+ 
+CA SACHIN SINGHAL 
+Partner 
+M. No: 505732 
+ 
+UDIN: 26505732GWUXQV5500 
+ 
+Place: New Delhi 
+Date: 10.12.2026 
+ 
+ 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:23:14 
++05'30'
+
+---
+
+
+## Page 19
+
+Page 10 of 12 
+ 
+Annexure A 
+List of entities included in the EIHL group 
+S. No. Name 
+Geography 
+Relation 
+1 
+Ebix International Holdings Limited 
+(EIHL) 
+UK 
+Associate of Vikas Lifecare Limited 
+2 
+BuyForex India Limited 
+India 
+Step down Subsidiary of EIHL 
+3 
+Ebix Cabs Private Limited 
+India 
+Step down Subsidiary of EIHL 
+4 
+Ebix Cash World Money Global 
+IFSC Private Limited 
+India 
+Step down Subsidiary of EIHL 
+5 
+Ebix Corporate Services Pvt Ltd 
+India 
+Step down Subsidiary of EIHL 
+6 
+Ebix Emobility Limited (formerly 
+known as Trimax Data Centre 
+Services Limited) 
+India 
+Step down Subsidiary of EIHL 
+7 
+Ebix Insuretech Private Limited 
+India 
+Step down Subsidiary of EIHL 
+8 
+Ebix Money Express Private Limited 
+India 
+Step down Subsidiary of EIHL 
+9 
+Ebix Payment Services Private 
+Limited 
+India 
+Step down Subsidiary of EIHL 
+10 
+Ebix Technologies Ltd (formerly 
+EbixCash Limited) 
+India 
+Step down Subsidiary of EIHL 
+11 
+Ebix Travels Private Limited 
+India 
+Step down Subsidiary of EIHL 
+12 
+Ebix Vayam Technologies Pvt Ltd 
+India 
+Step down Subsidiary of EIHL 
+13 
+EbixCash Mobility Software India 
+Limited 
+India 
+Step down Subsidiary of EIHL 
+14 
+EbixCash World Money Limited 
+India 
+Step down Subsidiary of EIHL 
+15 
+Interactive Financial & Trading 
+Services Private Limited 
+India 
+Step down Subsidiary of EIHL 
+16 
+Interactive Tradex India Private 
+Limited 
+India 
+Step down Subsidiary of EIHL 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:23:30 
++05'30'
+
+---
+
+
+## Page 20
+
+Page 11 of 12 
+ 
+S. No. Name 
+Geography 
+Relation 
+17 
+Delphi World Money Limited 
+India 
+Step down Subsidiary of EIHL 
+18 
+Ebix Insurance Broking Private 
+Limited 
+India 
+Associate company of EIHL 
+19 
+Connectra Serviced Pvt Ltd 
+(formerly known as EbixCash Global 
+Services Pvt Ltd) 
+India 
+Step down Subsidiary of EIHL 
+20 
+Mercury Travels Pvt Ltd 
+India 
+Step down Subsidiary of EIHL 
+21 
+Routier Operations Consulting 
+Private Limited (till 28th April 2026) 
+India 
+Step down Subsidiary of EIHL 
+22 
+Smartclass Educational Services 
+Private Ltd 
+India 
+Step down Subsidiary of EIHL 
+23 
+Zillious Solutions Private Limited 
+India 
+Step down Subsidiary of EIHL 
+24 
+Ebix Asia Holdings Inc. 
+Mauritius 
+Step down Subsidiary of EIHL 
+25 
+Ebix Asia Pacific FZ- LLC 
+Dubai 
+Step down Subsidiary of EIHL 
+26 
+Ebix Australia (VIC) Pty Ltd 
+Australia 
+Step down Subsidiary of EIHL 
+27 
+Ebix Australia PTY LTD 
+Australia 
+Step down Subsidiary of EIHL 
+28 
+Ebix Exchange Australia PTY Ltd 
+Australia 
+Step down Subsidiary of EIHL 
+29 
+Fintechnix Ltd 
+Australia 
+Step down Subsidiary of EIHL 
+30 
+Ebix E Learning Ventures Pte Ltd 
+Singapore 
+Step down Subsidiary of EIHL 
+31 
+Ebix Europe Limited 
+UK 
+Step down Subsidiary of EIHL 
+32 
+Ebix Financial Technologies FZ LLC 
+(formerly known as Miles Software 
+Solutions FZ-LLC) 
+UAE 
+Step down Subsidiary of EIHL 
+33 
+Ebix Latin America Technologia E 
+Consultoria LTDA 
+Brazil 
+Step down Subsidiary of EIHL 
+34 
+Ebix New Zealand Limited 
+New Zealand Step down Subsidiary of EIHL 
+35 
+Ebix Singapore Pte. Ltd 
+Singapore 
+Step down Subsidiary of EIHL 
+SACHIN SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:23:46 +05'30'
+
+---
+
+
+## Page 21
+
+Page 12 of 12 
+ 
+S. No. Name 
+Geography 
+Relation 
+36 
+EbixCash Exchange Pte Ltd 
+Singapore 
+Step down Subsidiary of EIHL 
+37 
+Globalepay Limited-Canada 
+Canada 
+Step down Subsidiary of EIHL 
+38 
+Miles Software Solutions Inc. 
+Philippines 
+Step down Subsidiary of EIHL 
+39 
+PT Adya Tours 
+Indonesia 
+Step down Subsidiary of EIHL 
+40 
+Swiss Bueru GMBH 
+Switzerland 
+Step down Subsidiary of EIHL 
+41 
+Via Philippines Travel Corporation 
+Philippines 
+Step down Subsidiary of EIHL 
+42 
+Ebix Canada Solutions 
+Canada 
+Step down Subsidiary of EIHL 
+43 
+Ebix Latin America LLC 
+US 
+Step down Subsidiary of EIHL 
+44 
+Ebix Travels Middle East FZ LLC 
+UAE 
+Step down Subsidiary of EIHL 
+45 
+Flight Raja Travels Singapore Pte 
+Ltd 
+Singapore 
+Step down Subsidiary of EIHL 
+46 
+ADAM Inc. 
+US 
+Step down Subsidiary of EIHL 
+47 
+Confirmnet INC US 
+US 
+Step down Subsidiary of EIHL 
+48 
+Ebix Consulting Inc. (liquidated on 
+April 6, 2026) 
+US 
+Step down Subsidiary of EIHL 
+49 
+Ebix International US 
+US 
+Step down Subsidiary of EIHL 
+50 
+Facts Services Inc.-US 
+US 
+Step down Subsidiary of EIHL 
+51 
+Health Connect LLC-US 
+US 
+Step down Subsidiary of EIHL 
+ 
+ 
+SACHIN 
+SINGHAL
+Digitally signed by SACHIN 
+SINGHAL 
+Date: 2026.12.10 16:24:00 
++05'30'
+
+---
+
+
+## Page 22
+
+Year Ended
+Sr. No. Particulars 
+30-Jun-26
+31-Mar-26
+30-Jun-25
+31-Mar-26
+Unaudited
+Audited
+Unaudited-
+Restated
+Audited
+1
+Revenue from Operations
+a.
+Revenue from Operations
+         8,335.40       16,862.38 
+        9,238.36       49,936.33 
+2
+Other Income
+            399.30              87.96       13,326.72       13,574.00 
+3
+Total Income (1+2)
+         8,734.70       16,950.34 
+      22,565.08       63,510.33 
+4
+EXPENSES :
+a.
+Cost of Materials Consumed
+            423.94            593.31 
+             24.37         1,731.23 
+b.
+Purchases of Stock-in-Trade
+         7,718.38       15,658.62 
+        9,007.67       46,512.96 
+c.
+Change in inventory of finished goods, work in progress and stock in trade
+               -1.10               25.37             (88.24)            122.53 
+d.
+Employee Benefits Expense
+              52.94              95.61            106.99            417.47 
+e.
+Finance Costs
+            202.60            155.34 
+           115.50            651.78 
+f.
+Depreciation and Amortisation Expense
+            137.05            144.52 
+           147.78            592.92 
+g.
+Other Expenses
+            229.06         3,117.53 
+           464.94         5,985.56 
+Total Expenses 
+         8,762.88       19,790.29 
+        9,779.01       56,014.44 
+5
+Profit Before Exceptional Items and Tax (3-4)
+            (28.18)       (2,839.96)      12,786.07         7,495.88 
+6
+Exceptional Items
+          (739.72)                  -   
+                  -                     -   
+Share in profit ( Loss) in Associate Company 
+         2,046.29         6,366.71 
+         (273.15)
+      (6,782.23)
+7
+Profit/ (Loss) Before Tax (5-6)
+         1,278.39         3,526.75 
+      12,512.93            713.65 
+8
+Tax Expense/(Benefits):
+i. Current Tax
+                   -              (12.50)
+             12.66                0.81 
+ii. Deferred Tax
+            (43.34)          (620.37)                  -         (1,123.35)
+iii. Previous Year Income Tax
+                   -                     -   
+                  -                     -   
+Total Tax Expense (i+ii+iii)
+            (43.34)          (632.87)             12.66       (1,122.54)
+9
+Net Profit/(Loss) from continuing operations (7-8)
+         1,321.73         4,159.62 
+      12,500.28         1,836.19 
+10
+Profit/(loss) from discontinued operations
+                  -   
+11
+Tax expenses of discontinued operations
+                  -   
+12
+Profit/(loss) from Discontinued operations (after tax) (10-11)
+13
+Profit/(loss) for the period (9+12)
+          1,321.73          4,159.62        12,500.28          1,836.19 
+Other Comprehensive Income :
+A.) (i) Items that will not be reclassified to Profit and Loss
+               9.23 
+           (32.85)
+             11.64            (54.93)
+ (ii) income tax relating to items that will not be reclassifed to profit or loss
+               -2.32                 6.97               (2.93)              12.53 
+B) (i) items that will be reclassified to profit and loss account
+                0.23                 0.76                 1.09                 2.22 
+ (ii) income tax relating to items that will be reclassifed to profit or loss
+               -0.06               (0.19)              (0.27)              (0.56)
+Share of Other Comprehensive Income of associates
+                    -               122.18                 8.10             158.07 
+14
+Total Other Comprehensive Income
+               7.08 
+             96.86              17.63            117.32 
+15
+Total comprehensive income (Comprising Profit (Loss) and Other 
+Comprehensive Income for the period) (13+14)
+          1,328.81          4,256.49        12,517.90          1,953.52 
+16
+Profit for the period attributable to:
+Shareholders of the Company
+         1,377.27         4,157.47 
+      12,499.59         1,840.88 
+Non-controling interests
+            (55.54)               2.14                0.69              (4.69)
+         1,321.73         4,159.61 
+      12,500.27         1,836.19 
+17
+Other comprehensive income for the period attributable to:
+Shareholders of the Company
+               7.08 
+             96.88              17.63            117.34 
+Non-controling interests
+                   -                (0.02)
+                  -                (0.02)
+               7.08 
+             96.86              17.63            117.32 
+18
+Total comprehensive income for the period attributable to:
+  
+  
+Shareholders of the Company
+         1,384.35         4,254.36 
+      12,517.21         1,958.23 
+Non-controling interests
+            (55.54)               2.12                0.69              (4.71)
+         1,328.81         4,256.48 
+      12,517.90         1,953.52 
+19
+Paid up Equity Share Capital (Face Value Rs.1 each)
+       18,598.36       18,598.36 
+      18,598.36       18,598.36 
+20
+Earning per Equity Share:
+  
+  
+Equity shares of par value Rs 1 each 
+Basic 
+      0.07 
+     0.22 
+     0.67 
+     0.10 
+Diluted 
+      0.07 
+     0.22 
+     0.67 
+     0.10 
+For Vikas Lifecare Limited
+Sundeep Kumar Dhawan
+Managing director
+DIN : 09508137
+Place: New Delhi
+Date: 10-12-2026
+VIKAS LIFECARE LIMITED
+CIN - L25111DL1995PLC073719
+REGD OFF: VIKAS HOUSE,3,ARIHANT NAGAR ROHTAK ROAD,PUNJABI BAGH WEST,DELHI-110026 PH NO: 011-40450110  EMAIL - 
+info@vikaslifecarelimited.com
+Three Months Ended
+UNAUDITED CONSOLIDATED FINANCIAL RESULTS FOR THE QUARTER  ENDED 30TH JUNE,  2026
+SUNDEEP 
+KUMAR 
+DHAWAN
+Digitally signed by SUNDEEP KUMAR DHAWAN 
+DN: c=IN, o=Personal, 
+pseudonym=ixk1rfpsmg4w857e6a3hj2zv0bdylcq9, 
+2.5.4.20=af48fcd1db1a066b870ea81c36068e98188597c1ad2
+b0b5f5e2faa962793fdf4, postalCode=110060, st=Delhi, 
+serialNumber=40e89d5db3faa1a156367aa6039e7a3f88b02c6
+75a15667c6c3528cfb10afaea, cn=SUNDEEP KUMAR DHAWAN 
+Date: 2026.12.10 16:43:03 +05'30'
+
+---
+
+
+## Page 23
+
+VIKAS LIFECARE LIMITED
+CIN: L25111DL1995PLC073719
+Information on Segment Reporting pursuant to Ind AS 108 - Operating Segments
+Operating segments:
+Trading & Manufacturing Division -Agro
+Trading & Manufacturing Division -Polymers
+Trading Division -Infrastructure
+Trading Division- Gas Meter
+Identification of segments: 
+Segment revenue and results
+1. 
+Three months 
+Year Ended
+For the period 
+ended June 
+30th, 2026
+For the period 
+ended March   
+31st, 2026
+For the period 
+ended June 
+30th, 2025
+For the period 
+ended March 
+31st, 2026
+Domestic
+8,335.40
+           
+16,862.38
+        
+9,238.36
+          
+49,936.33
+         
+Export:-
+-
+                   
+-
+                  
+-
+                  
+-
+                   
+Ghana
+-
+                   
+-
+                  
+-
+                  
+-
+                   
+Total
+8,335.40
+           
+16,862.38
+        
+9,238.36
+          
+49,936.33
+         
+2. Revenue by nature of products 
+For the period 
+ended June 
+30th, 2026
+For the period 
+ended March   
+31st, 2026
+For the period 
+ended June 
+30th, 2025
+For the period 
+ended March 
+31st, 2026
+(a)
+Real estate Division
+-
+                   
+-
+                  
+-
+                  
+-
+                   
+(b)
+Trading & Manufacturing Division -Polymers
+968.93
+              
+1,040.37
+          
+306.28
+             
+2,726.24
+           
+(c)
+Trading & Manufacturing Division -Agro 
+6,058.10
+           
+13,216.71
+        
+7,546.54
+          
+40,684.31
+         
+(d)
+Trading & Maniufacturing Division -Infrastructure 
+1,308.37
+           
+2,327.65
+          
+1,307.80
+          
+6,126.55
+           
+(e)
+Trading Division- Gas Meter
+-
+                   
+126.00
+             
+77.75
+               
+247.58
+              
+(f)
+Income From Advertisement and Sponsorship Services
+-
+                   
+151.65
+             
+-
+                  
+151.65
+              
+Total
+8,335.40
+           
+16,862.38
+        
+9,238.36
+          
+49,936.33
+         
+3. Segment Results before tax and interest
+For the period 
+ended June 
+30th, 2026
+For the period 
+ended March   
+31st, 2026
+For the period 
+ended June 
+30th, 2025
+For the period 
+ended March 
+31st, 2026
+(a)
+Real estate Division
+-
+                   
+-
+                   
+-
+                   
+-
+                   
+(b)
+Trading & Manufacturing Division -Polymers
+122.43
+              
+99.70
+               
+27.13
+               
+137.47
+              
+(c)
+Trading & Manufacturing Division -Agro 
+54.41
+               
+428.47
+             
+170.33
+             
+1,206.26
+           
+(d)
+Trading & Maniufacturing Division -Infrastructure 
+17.33
+               
+-146.03
+            
+34.14
+               
+(63.13)
+              
+(e)
+Trading Division- Gas Meter
+-
+                   
+51.27
+               
+62.96
+               
+137.35
+              
+(f)
+Income From Advertisement and Sponsorship Services
+-
+                   
+151.65
+             
+-
+                   
+151.65
+              
+Sub Total
+194.18
+              
+585.07
+             
+294.56
+             
+1,569.61
+           
+Less: Finance Cost
+202.60
+              
+155.34
+             
+115.50
+             
+651.78
+              
+Add: Other Income
+399.30
+              
+87.96
+               
+13,326.72
+        
+13,574.00
+         
+Less: Unallocated Expenses
+(887.51)
+            
+-3,009.05
+         
+992.86
+             
+13,778.18
+         
+Profit before tax
+1,278.39
+           
+3,526.74
+          
+12,512.93
+        
+713.65
+              
+Less: Tax expenses
+-43.34
+               
+-632.87
+            
+12.66
+               
+(1,122.54)
+         
+Net profit/(loss) for the Period
+1,321.73
+           
+4,159.61
+          
+12,500.27
+        
+1,836.19
+           
+4. Major Customers 
+(a)
+(b)
+(c)
+(d)
+(e)
+For Vikas Lifecare Limited
+Sundeep Kumar Dhawan
+Managing Director
+DIN:09508137
+For the Year ended March 2026, the group does not have major customers as per IND-AS 108.
+Segment revenue and results include the respective amounts identifiable to each of the segments and amounts allocated on a
+reasonable basis.
+Particulars
+Particulars
+For the Quarter ended June 2026 Revenue from one customers of the Segment Trading & Manufecturing Division - Agro
+represented approximately Rs. 985.28 Lacs of the total revenue.
+For the Quarter ending March 2026, the group does not have major customers as per IND-AS 108.
+For the Quarter ended June 2025 Revenue from two customers of the Segment Trading & Manufecturing Division - Agro
+represented approximately Rs. 1,007.48 Lacs, and Rs. 969.73 Lacs of the total revenue.
+ NOTES FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS FOR THE QUARTER ENDED 30th JUNE, 2026 
+The chief operational decision maker monitors the operating results of its business segments separately for the purpose of
+making decisions about resource allocation and performance assessment. Segment performance is evaluated based on profit
+and loss of the segment and is measured consistently with profit or loss in these financial statements. Operating segments
+have been identified on the basis of the nature of products and Services.
+The expenses and income which are not directly attributable to any business segment are shown as unallocable expenditure
+(net of unallocable income).
+The measurement principles of segments are consistent with those used in preparation of these financial statements. There are
+no inter-segment transfers.
+Particulars
+SUNDEEP KUMAR 
+DHAWAN
+Digitally signed by SUNDEEP KUMAR DHAWAN 
+DN: c=IN, o=Personal, pseudonym=ixk1rfpsmg4w857e6a3hj2zv0bdylcq9, 
+2.5.4.20=af48fcd1db1a066b870ea81c36068e98188597c1ad2b0b5f5e2faa962793fdf4, 
+postalCode=110060, st=Delhi, 
+serialNumber=40e89d5db3faa1a156367aa6039e7a3f88b02c675a15667c6c3528cfb10afaea, 
+cn=SUNDEEP KUMAR DHAWAN 
+Date: 2026.12.10 16:43:37 +05'30'
+
+---
