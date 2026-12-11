@@ -1,5 +1,5 @@
 Ticker,Extraction_Date,About_&_Key_Points,Top_Level_Metrics,Pros_and_Cons_Summary,Quarterly_Results,Profit_Loss,Balance_Sheet,Cash_Flow,Detailed_Ratios,Four_CAGR_Boxes,Peers,Shareholding_Pattern
-DCBBANK,2026-12-10,"About
+DCBBANK,2026-12-11,"About
 DCB Bank was incorporated in 1995, by reconstituting the Development Co-operative Bank Ltd (DCBL) to Development Credit Bank Ltd as a joint-stock banking company.
 [1]
 Key Points
@@ -38,7 +38,7 @@ Expenses +,412,427,434,463,504,523,539,605,539,597,594,593,630
 Financing Profit,63,47,73,34,5,20,19,-24,57,27,62,91,69
 Financing Margin %,5%,3%,5%,2%,0%,1%,1%,-1%,3%,1%,3%,5%,3%
 Other Income +,107,124,136,143,205,184,219,236,186,221,212,196,249
-Depreciation,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0
+Depreciation,0,0,0,0,0,0,0,0,0,0,0,0,0
 Profit before tax,171,171,210,177,210,204,238,212,243,249,273,287,318
 Tax %,26%,26%,26%,26%,26%,26%,26%,26%,24%,26%,25%,26%,26%
 Net Profit +,127,127,156,131,155,151,177,157,184,185,206,213,236
@@ -58,7 +58,7 @@ Profit before tax,208,261,307,386,507,492,453,390,628,722,829,977
 Tax %,8%,26%,35%,36%,36%,31%,26%,26%,26%,26%,26%,25%
 Net Profit +,191,195,200,245,325,338,336,288,466,536,615,732
 EPS in Rs,6.78,6.84,7.00,7.96,10.51,10.89,10.81,9.25,14.95,17.13,19.58,22.73
-Dividend Payout %,-0%,-0%,7%,9%,10%,-0%,-0%,11%,8%,7%,7%,6%","Unnamed: 0,Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S),Mar 2026  (S),Sep 2026  (S)
+Dividend Payout %,0%,0%,7%,9%,10%,0%,0%,11%,8%,7%,7%,6%","Unnamed: 0,Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S),Mar 2026  (S),Sep 2026  (S)
 Equity Capital,282,284,285,308,310,310,311,311,312,313,314,322,322
 Reserves,1307,1508,1920,2500,2806,3112,3448,3738,4255,4758,5376,6213,6610
 Deposits,12674,14926,19289,24007,28435,30370,29704,34692,41239,49353,60031,72583,76839
