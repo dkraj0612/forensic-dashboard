@@ -1,0 +1,8 @@
+{
+    "ticker": "TMCINDIA",
+    "category": "Insider_Trades",
+    "extraction_date": "2026-12-12",
+    "ai_summary": "### Executive Summary  **Key Takeaways:**  TMC Transformers (India) Limited submitted its Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information (UPSI) and Code of Conduct for Prevention of Insider Trading, effective from its listing date on December 11, 2026. The document establishes strict regulatory frameworks\u2014including \"Need-to-Know\" protocols, Chinese walls, and designated trading windows\u2014to comply with SEBI (Prohibition of Insider Trading) Regulations, 2015.  **Material Impacts:**  The implementation formally binds all directors, promoters, key managerial personnel, and designated persons to pre-clearance procedures and trading blackouts during sensitive financial periods. It institutes a Compliance Officer (CS Khushali Patel) responsible for monitoring trades, maintaining digital databases, and enforcing punitive measures for non-compliance.   **Red Flags:**  The filing exhibits standard compliance disclosures with no overt financial or regulatory red flags; however, the broad inclusion of connected persons and external consultants heightens operational risks regarding potential data leaks, placing heavy reliance on the strict enforcement of the newly established Chinese walls.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b596103a-71b7-4d0f-91c0-142f6703d56b.pdf",
+    "file_type": "pdf"
+}

@@ -1,0 +1,25 @@
+---
+metadata:
+  company_name: "TIERAMET"
+  call_date: "2026-12-12"
+  reporting_period: "Earnings_Call_Transcript11_Dec-_Tieramet_submits_transcript_of_Q2H1_FY27_earnings_call_held_November"
+  source_url: "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b9262633-3f17-4809-8738-7855f4ce1d80.pdf"
+telemetry_matrix:
+  obfuscation_fog_index: 11.99
+  total_word_volume: 7603
+---
+
+# Concall NLP Analysis: TIERAMET
+**Source URL:** [Listen/Read Original](https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b9262633-3f17-4809-8738-7855f4ce1d80.pdf)
+
+---
+### 🤖 AI Intelligence Summary
+> ### Executive Summary  Tieramet Limited reported its highest-ever quarterly turnover exceeding ₹1,000 crores for Q2 FY27, alongside a credit rating upgrade to A- by ICRA. However, the company faces material headwinds from a sharp 15-16% correction in global copper prices, which management expects will temporarily pressure near-term top-line revenue and lower per-ton EBITDA in Q3 FY27. Despite these volatility risks, management maintains a hedged exposure strategy (85% on MCX) and targets stable operating margins between 4.5% and 5.0% going forward.
+
+---
+## 1. Behavioral Warning Flags
+* ✅ **[STABILITY]** No severe behavioral manipulation thresholds breached in the transcript language.
+
+---
+## SECTION A: PREPARED STATEMENTS
+TIERAMET TIERAMET LIMITED Registered Office : Sy. No. 98-105,107,111,230,231,232,234, Shabashpally, Medak, Shivampet Mandal, Narsapur Taluk, Medak District - 502334. Telangana, E.mail:info@tieramet.com GSTIN:36AAMCT2253R1ZM CINNo.: U24201TS2025PLC203148 TML/SECT/04/2026-27 Date: December 11, 2026 The Secretary, The Secretary, National Stock Exchange of India Ltd., BSE Limited, Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai- 400 051. Serip Code: TIERAMET Phiroze Jejeebhoy Towers, Dalal Street, Mumbai- 400 001. Serip Code: 544968 Dear Sir/Madam, Subject: Transcript of Q2 and H1 FY27 Earnings Conference Call held on November 20,2026 Pursuant to the Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, and the grant of final listing approval by BSE Limited and National Stock Exchange of India Limited, and subsequent to the commencement of trading on the said stock exchanges, we enclose herewith the transcript of the Earnings Conference Call of Tieramet Limited for the quarter and half year ended September 30, 2026, held on Friday, November 20, 2026 at 4:00 P.M. (IST) as a matter of compliance and in the interest of public dissemination. The transcript will also be made available on the website of the Company at www.ticramet.com. Kindly take the same on record. Thanking you, Yours faithfully, For TIERAMET LIMITED P DEVENDRA SURANA MANAGING DIRECTOR DIN-00077296 Encl.: A/a . - . Telangana, India. te Office : 5th Floor, Surya Towers, Sardar Patel Road, Secunderabad - 500 003 Corporéte Phone : 040-44665700 / 27845119 DEVENDRA SURANA Digitally signed by DEVENDRA SURANA DN: c=IN, o=Personal, 2.5.4.20=6C6F75F84CA5C85911968C72528AE7A54C0B974042BF4EF F3D7D07370BAA4B74, postalCode=500009, st=Andhra Pradesh, serialNumber=607D07F8956BF819026CD1662D61125F42D774045E 25EE5F0D00442283B9C39B, cn=DEVENDRA SURANA Date: 2026.12.11 16:46:04 +05'30' H O S T E D B Y S P E A K E R S Mr. Devendra Surana Managing Director Mr. Advait Surana Executive Director Mr. Surendra Bhutoria Chief Financial Officer M O D E R A T O R Vinita Pandya Raadhi Capital Tieramet Limited Q2 & H1 FY27 Earnings Conference Call Tieramet Limited Q2 & H1 FY27 Earnings Conference Call Page 2 of 29 Moderator Good evening, ladies and gentlemen. Welcome to the Q2 and H1 FY27 earnings conference call of Tieramet Limited hosted by Raadhi Capital. As a reminder, all attendees will be in the listen- only mode, and there will be an opportunity for you to ask questions after the presentation concludes. If you have any questions, please feel free to press the raise hand button; we will call on you in turn and unmute your line so you can speak. Important note: if you need to ask a question, please ensure Microsoft Teams has permission to access your microphone when you log in, otherwise you will not be able to unmute. Please note that this conference is being recorded. Kindly also note that the audio of the earnings call is a corporate material of Tieramet Limited and cannot be copied, rebroadcasted, or attributed in the PR media without specific and written consent of the company. Please note that anything said on this call that reflects the outlook towards the future, which can be construed as a forward-looking statement, must be reviewed in conjunction with the risk that the company faces. A copy of the disclosure is available on the investor relations section of the website as well as on the stock exchanges. To give you an in-depth understanding of the company and answer all your queries, we have from the management side today: Mr. Devendra Surana, Managing Director; Mr. Advait Surana, Executive Director; Mr. Surendra Bhutoria, Chief Financial Officer;... *(Truncated for storage. See Source URL)*

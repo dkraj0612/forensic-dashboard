@@ -1,0 +1,8 @@
+{
+    "ticker": "PATELENG",
+    "category": "Order_Book",
+    "extraction_date": "2026-12-12",
+    "ai_summary": "Skipped: Document exceeds 150 pages (999 pages).",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52652081-18c8-474b-ae86-e73b667bc400.pdf",
+    "file_type": "pdf"
+}

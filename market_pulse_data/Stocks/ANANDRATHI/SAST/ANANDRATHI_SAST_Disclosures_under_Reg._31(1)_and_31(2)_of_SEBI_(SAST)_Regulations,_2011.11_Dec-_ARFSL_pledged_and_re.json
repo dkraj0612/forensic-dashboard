@@ -1,0 +1,8 @@
+{
+    "ticker": "ANANDRATHI",
+    "category": "SAST",
+    "extraction_date": "2026-12-12",
+    "ai_summary": "### Executive Summary  **Key Takeaways:**  The document is a regulatory disclosure (under SEBI SAST Regulations) by Anand Rathi Financial Services Limited detailing the creation and subsequent release of share pledges for Anand Rathi Wealth Limited. Specifically, 4,08,000 shares (0.25% of share capital) were pledged to Bajaj Financial Securities Limited on December 9, 2026, and subsequently unpledged the next day.  **Material Impacts:**  The prompt release of the shares restored the promoter's encumbered holding back to its baseline of 75,44,000 shares (4.54% of total share capital), ensuring no net change in long-term encumbrances from this specific transaction.  **Red Flags:**  The disclosure notes that the initial pledge had to be released because the shares were \"pledged in wrong account,\" indicating an operational or administrative error in collateral management with the broker.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=E7150A98_3F3F_45FD_A699_465F4D344CCC_174029.pdf",
+    "file_type": "pdf"
+}

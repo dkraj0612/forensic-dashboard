@@ -1,0 +1,8 @@
+{
+    "ticker": "ALLCARGO",
+    "category": "SAST",
+    "extraction_date": "2026-12-12",
+    "ai_summary": "### Executive Summary  * **Key Takeaways:** The Shashi Kiran Shetty Family Trust has successfully acquired and transferred 1,49,78,000 equity shares (representing 6.01% of the total share capital) of Allcargo Logistics Limited on November 26, 2026, without monetary consideration. This transaction represents a partial implementation of a broader exemption order granted by SEBI under Regulation 11 of the SAST Regulations.  * **Material Impacts:** The acquisition shifts a significant block of shares into the family trust structure, which would have otherwise triggered open offer requirements under Regulations 3(1) and 4 of the SAST Regulations absent the SEBI exemption.  * **Red Flags:** The acquirer explicitly notes that standard filing fees under Regulation 10(7) and prior/post intimation under Regulations 10(5) and 10(6) were omitted because the transaction relies on a Regulation 11 exemption rather than Regulation 10. While technically justified by the trust as a condition of the specific order, this divergence from standard reporting channels requires careful regulatory verification to ensure complete compliance.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=17EA8EE1_BDF8_4AFD_84EF_2B605384D815_133356.pdf",
+    "file_type": "pdf"
+}

@@ -1,0 +1,8 @@
+{
+    "ticker": "NAZARA",
+    "category": "SAST",
+    "extraction_date": "2026-12-12",
+    "ai_summary": "**Executive Summary:**  * **Key Takeaway:** Nazara Technologies disclosed a cybersecurity incident involving its subsidiary, Paper Boat Apps, where a third party used exposed credentials to gain unauthorized access to cloud systems and potentially accessed customer and business contact data.  * **Material Impacts:** While the incident has been contained with no service disruptions, the potentially compromised data includes contact, account, transaction information, limited payment card details, and\u2014in a small number of cases\u2014bank accounts and identity documents.  * **Red Flags:** The use of \"exposed credentials\" points to a critical security oversight, and the potential exposure of sensitive Personally Identifiable Information (PII) like identity documents and financial data introduces significant regulatory and reputational risks, which are currently being investigated by Ernst & Young.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=444af05c-0b68-44c5-b74a-a649d35cda9b.pdf",
+    "file_type": "pdf"
+}
