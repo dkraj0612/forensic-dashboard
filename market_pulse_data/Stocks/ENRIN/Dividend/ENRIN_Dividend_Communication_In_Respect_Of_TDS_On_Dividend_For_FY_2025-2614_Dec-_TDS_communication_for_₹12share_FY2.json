@@ -1,0 +1,8 @@
+{
+    "ticker": "ENRIN",
+    "category": "Dividend",
+    "extraction_date": "2026-12-15",
+    "ai_summary": "### Executive Summary  * **Key Takeaways:** Siemens Energy India Limited has recommended a dividend of \u20b912 per equity share for the financial year ended September 30, 2026, and outlined mandatory Tax Deduction at Source (TDS) guidelines. Shareholders must submit valid tax documents, declarations, or lower-withholding certificates by **January 15, 2027**, to determine the appropriate tax rate. * **Material Impacts:** Resident members with valid PAN will face a 10% TDS, whereas non-residents and those without valid PAN face a maximum deduction of 20% (plus applicable surcharge and cess). Non-resident shareholders wishing to claim Double Tax Avoidance Treaty (DTAA) benefits must furnish a Tax Residency Certificate, Form 41, and specific self-declarations, or risk automatic 20% tax withholding. * **Red Flags:** Failure to submit the required documentation by the January 15, 2027 deadline will result in the company defaulting to the highest applicable tax withholding rate (up to 20%), with no subsequent appeals for tax determination entertained post-deadline. Additionally, incomplete forms or missing mandatory fields will cause rejections, forcing shareholders to rely on post-filing tax return refunds.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4c6ec5c5-2efc-41d5-b70b-d3107700023d.pdf",
+    "file_type": "pdf"
+}

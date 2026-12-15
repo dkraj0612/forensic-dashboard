@@ -1,0 +1,8 @@
+{
+    "ticker": "INDIGO",
+    "category": "Regulatory_Risk",
+    "extraction_date": "2026-12-15",
+    "ai_summary": "**Executive Summary**  * **Key Takeaways:** InterGlobe Aviation Limited (IndiGo) experienced a temporary global  Microsoft services outage that disrupted its reservations and check-in processes, prompting the cancellation of several flights and the activation of alternative airport systems. * **Material Impacts:** Operations are progressively stabilizing with systems fully restored, while affected passengers were accommodated with complimentary rescheduling, full refunds, and refreshments.  * **Red Flags:** The incident highlights a significant operational vulnerability to third-party IT dependencies (Microsoft services), resulting in customer disruption and forced flight cancellations.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d5367fd3-2d76-4d81-aef5-e02bc9bd18e3.pdf",
+    "file_type": "pdf"
+}

@@ -1,0 +1,8 @@
+{
+    "ticker": "KPRMILL",
+    "category": "Insider_Trades",
+    "extraction_date": "2026-12-15",
+    "ai_summary": "Skipped: Document exceeds 150 pages (999 pages).",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68f65afa-86fb-4f6f-8379-a43d1c6ab0ab.pdf",
+    "file_type": "pdf"
+}
