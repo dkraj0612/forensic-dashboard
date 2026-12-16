@@ -1,5 +1,5 @@
 Ticker,Extraction_Date,About_&_Key_Points,Top_Level_Metrics,Pros_and_Cons_Summary,Quarterly_Results,Profit_Loss,Balance_Sheet,Cash_Flow,Detailed_Ratios,Four_CAGR_Boxes,Peers,Shareholding_Pattern
-GLOBAL,2026-12-15,"About
+GLOBAL,2026-12-16,"About
 Incorporated in 2011, Global Education Ltd
 is an educational service and consultancy provider
 [1]
@@ -8,12 +8,12 @@ Busienss Overview:
 [1]
 GEL is an ISO-certified educational service provider and consultancy firm which provides consultancy services and skill development programs to educational institutes.
 Read More
-                - BE","Market Cap: ₹ 820 Cr.
-Current Price: ₹ 161
+                - BE","Market Cap: ₹ 855 Cr.
+Current Price: ₹ 168
 High / Low: ₹ 175 / 73.4
-Stock P/E: 20.9
+Stock P/E: 21.8
 Book Value: ₹ 30.0
-Dividend Yield: 0.62 %
+Dividend Yield: 0.58 %
 ROCE: 29.2 %
 ROE: 22.0 %
 Face Value: ₹ 2.00","PROS:
@@ -30,7 +30,7 @@ Expenses +,9,7,11,7,11,10,10,9,17,19,13,8,17
 Operating Profit,14,12,8,8,14,6,7,6,9,10,11,6,11
 OPM %,62%,65%,42%,54%,56%,37%,40%,41%,33%,34%,47%,41%,39%
 Other Income +,1,2,1,2,1,3,1,1,3,0,0,0,17
-Interest,0,0,0,0,0,0,0,0,0,0,0,0,0
+Interest,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0,-0
 Depreciation,1,1,1,1,1,1,1,1,1,1,1,1,1
 Profit before tax,14,12,7,9,14,8,6,6,10,9,11,5,27
 Tax %,23%,27%,29%,22%,24%,26%,25%,25%,26%,25%,23%,25%,25%
@@ -43,21 +43,21 @@ Expenses +,3,6,19,21,20,15,23,28,30,37,58,58
 Operating Profit,2,6,7,10,10,11,17,34,44,35,36,38
 OPM %,46%,50%,28%,33%,34%,42%,42%,55%,59%,48%,38%,40%
 Other Income +,0,0,1,2,2,2,2,2,5,6,4,18
-Interest,0,0,0,0,0,0,0,0,0,0,0,0
+Interest,0,0,0,0,0,0,-0,0,0,0,-0,0
 Depreciation,1,1,1,2,3,3,4,6,4,4,4,4
 Profit before tax,2,5,7,10,9,11,15,30,45,37,35,52
 Tax %,33%,34%,32%,30%,28%,26%,26%,26%,25%,24%,25%,
 Net Profit +,1,3,5,7,7,8,11,23,34,28,26,39
 EPS in Rs,0.30,0.91,0.99,1.36,1.30,1.55,2.13,4.44,6.65,5.54,5.21,7.72
-Dividend Payout %,0%,0%,20%,9%,24%,13%,28%,23%,30%,27%,19%,","Unnamed: 0,Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018,Mar 2019,Mar 2020,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
+Dividend Payout %,-0%,-0%,20%,9%,24%,13%,28%,23%,30%,27%,19%,","Unnamed: 0,Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018,Mar 2019,Mar 2020,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026,Sep 2026
 Equity Capital,0.04,1,2,2,2,2,10,10,10,10,10,10
 Reserves,2.0,5,17,23,28,35,37,55,79,100,121,143
 Borrowings +,1.0,3,0,0,0,0,0,0,0,0,0,0
 Other Liabilities +,1.0,2,3,4,4,4,6,9,9,6,9,15
 Total Liabilities,4.0,10,23,29,35,41,52,74,98,116,140,168
 Fixed Assets +,1.0,4,1,3,4,3,16,13,12,14,18,17
-CWIP,0.0,0,1,0,0,0,0,0,1,2,0,0
-Investments,0.0,0,0,0,5,5,0,19,26,43,62,85
+CWIP,-0.0,0,1,0,0,0,0,0,1,2,0,0
+Investments,-0.0,0,0,0,5,5,0,19,26,43,62,85
 Other Assets +,3.0,6,20,26,26,34,36,41,59,58,60,66
 Total Assets,4.0,10,23,29,35,41,52,74,98,116,140,168","Unnamed: 0,Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018,Mar 2019,Mar 2020,Mar 2022,Mar 2023,Mar 2024,Mar 2025,Mar 2026
 Cash from Operating Activity +,1,3,3,2,-3,-1,21,26,22,24,18
@@ -87,21 +87,21 @@ TTM:,79%
 10 Years:,%
 5 Years:,79%
 3 Years:,8%
-1 Year:,80%
+1 Year:,79%
 
 [Return on Equity]
 10 Years:,%
 5 Years:,30%
 3 Years:,30%
 Last Year:,22%","Company,Rs. CMP Current Price,P/E Price to Earning,Rs.Cr. Mar Cap Market Capitalization,Div Yld Dividend yield,Rs.Cr. NP Qtr Net Profit latest quarter,Qtr Profit Var YOY Quarterly profit growth,Rs.Cr. Sales Qtr Sales latest quarter,Qtr Sales Var YOY Quarterly sales growth,ROCE Return on capital employed
-Global Education,161.0,20.9,820,0.62%,20.59,179%,28,9%,29%
-Aptech,71.29,13.6,414,6.31%,9.19,67%,148,9%,15%
-Career Point Edu,180.0,12.0,328,1.39%,8.73,83%,19,70%,48%
-NIIT,73.2,98.4,1003,1.37%,-1.84,-201%,98,-6%,2%
-Vinsys IT Serv.,599.0,32.4,884,0%,6.42,-28%,139,16%,21%
+Global Education,168.0,21.8,855,0.58%,20.59,179%,28,9%,29%
+Aptech,71.3,13.6,414,6.29%,9.19,67%,148,9%,15%
+Career Point Edu,176.0,11.7,320,1.42%,8.73,83%,19,70%,48%
+NIIT,72.08,97.0,987,1.38%,-1.84,-201%,98,-6%,2%
+Vinsys IT Serv.,583.0,31.6,859,0%,6.42,-28%,139,16%,21%
 Ascensive Educa.,16.0,36.3,65,0%,0.54,-76%,25,-8%,25%
-Walchand People,114.0,7.5,33,0.88%,1.1,-8%,10,6%,16%
-Median: 3 Co.,161.0,13.6,414,1.39%,9.19,83%,28,9%,29%","Unnamed: 0,Dec 2023,Mar 2024,Jun 2024,Sep 2024,Dec 2024,Mar 2025,Jun 2025,Sep 2025,Dec 2025,Mar 2026,Jun 2026,Sep 2026
+Walchand People,112.0,7.4,32,0.90%,1.1,-8%,10,6%,16%
+Median: 3 Co.,168.0,13.6,414,1.42%,9.19,83%,28,9%,29%","Unnamed: 0,Dec 2023,Mar 2024,Jun 2024,Sep 2024,Dec 2024,Mar 2025,Jun 2025,Sep 2025,Dec 2025,Mar 2026,Jun 2026,Sep 2026
 Promoters +,70.94%,70.94%,70.94%,70.94%,71.24%,71.73%,72.00%,72.00%,72.50%,72.73%,72.73%,72.73%
 FIIs +,0.14%,0.07%,0.07%,0.00%,0.00%,0.08%,0.00%,0.03%,0.45%,0.40%,0.03%,0.03%
 DIIs +,0.00%,0.00%,0.00%,0.00%,0.00%,0.00%,0.00%,0.00%,0.06%,0.06%,0.08%,0.08%

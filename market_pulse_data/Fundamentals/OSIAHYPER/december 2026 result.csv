@@ -1,5 +1,5 @@
 Ticker,Extraction_Date,About_&_Key_Points,Top_Level_Metrics,Pros_and_Cons_Summary,Quarterly_Results,Profit_Loss,Balance_Sheet,Cash_Flow,Detailed_Ratios,Four_CAGR_Boxes,Peers,Shareholding_Pattern
-OSIAHYPER,2026-12-15,"About
+OSIAHYPER,2026-12-16,"About
 Incorporated in 2014, Osia Hyper Retail Ltd is in the retail business through supermarket chain.
 [1]
 Key Points
@@ -40,36 +40,36 @@ Raw PDF,,,,,,,,,,,,,","Unnamed: 0,Mar 2014  (S)  6m,Mar 2015  (S),Mar 2016  (S),
 Sales +,0,19,53,95,141,230,341,316,590,732,1143,1427
 Sales growth,,""+2,205%"",+182%,+78%,+49%,+63%,+48%,-7%,+87%,+24%,+56%,+25%
 Expenses +,0,19,51,92,130,214,326,300,565,693,1076,1355
-Operating Profit,0,0,2,4,11,17,16,16,25,39,67,72
-OPM %,0.0%,1.8%,4.0%,3.7%,8%,7%,4.5%,5%,4.2%,5%,6%,5%
-Other Income +,0,0,0,0,1,1,3,1,2,5,6,6
-Interest,0,0,1,2,2,4,3,6,9,22,34,41
-Depreciation,0,0,1,1,1,2,3,4,6,8,10,11
-Profit before tax,0,0,1,1,8,12,12,8,12,13,29,26
+Operating Profit,-0,0,2,4,11,17,16,16,25,39,67,72
+OPM %,-0.0%,1.8%,4.0%,3.7%,8%,7%,4.5%,5%,4.2%,5%,6%,5%
+Other Income +,-0,0,0,0,1,1,3,1,2,5,6,6
+Interest,-0,0,1,2,2,4,3,6,9,22,34,41
+Depreciation,-0,0,1,1,1,2,3,4,6,8,10,11
+Profit before tax,-0,0,1,1,8,12,12,8,12,13,29,26
 Tax %,,25%,31%,38%,31%,30%,30%,31%,27%,29%,37%,24%
-Net Profit +,0,0,0,1,6,8,8,5,9,10,18,20
-EPS in Rs,0.00,0.01,0.05,0.13,0.80,1.16,0.89,0.57,0.95,0.92,1.38,1.19
-Dividend Payout %,,0%,0%,0%,0%,0%,0%,0%,0%,0%,0%,0%","Unnamed: 0,Mar 2014  (S),Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S),Sep 2025  (S)
+Net Profit +,-0,0,0,1,6,8,8,5,9,10,18,20
+EPS in Rs,-0.00,0.01,0.05,0.13,0.80,1.16,0.89,0.57,0.95,0.92,1.38,1.19
+Dividend Payout %,,-0%,-0%,-0%,-0%,-0%,-0%,-0%,-0%,-0%,-0%,-0%","Unnamed: 0,Mar 2014  (S),Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S),Sep 2025  (S)
 Equity Capital,0.01,2,2,2,4,4,6,6,6,10,13,16,18
-Reserves,0.0,0,0,4,16,24,71,76,85,103,186,376,414
+Reserves,-0.0,0,0,4,16,24,71,76,85,103,186,376,414
 Borrowings +,0.0,1,12,20,23,42,35,52,78,124,124,191,171
-Other Liabilities +,0.0,3,12,24,35,66,92,127,212,198,224,256,270
+Other Liabilities +,-0.0,3,12,24,35,66,92,127,212,198,224,256,270
 Total Liabilities,0.0,6,27,50,78,137,204,262,381,435,548,839,872
-Fixed Assets +,0.0,1,6,8,20,25,25,35,54,65,72,68,63
-CWIP,0.0,0,0,7,2,0,0,0,0,0,0,0,0
-Investments,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+Fixed Assets +,-0.0,1,6,8,20,25,25,35,54,65,72,68,63
+CWIP,-0.0,0,0,7,2,0,0,0,0,0,0,0,0
+Investments,-0.0,0,0,0,0,0,0,0,0,0,0,0,0
 Other Assets +,0.0,5,20,34,57,112,179,227,328,370,476,771,809
 Total Assets,0.0,6,27,50,78,137,204,262,381,435,548,839,872","Unnamed: 0,Mar 2014  (S),Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S)
-Cash from Operating Activity +,0.0,0,-3,2,3,3,-13,-7,8,0,9,-230
-Cash from Investing Activity +,0.0,0,-6,-10,-9,-8,-7,-14,-25,-20,-17,-7
-Cash from Financing Activity +,0.0,0,11,8,7,5,22,21,15,35,34,201
-Net Cash Flow,0.0,0,1,0,1,-1,2,-0,-2,15,26,-37
-Free Cash Flow,0.0,0,-9,-8,-4,-3,-15,-21,-17,-20,-7,-238
-CFO/EBITDA  Share of operating profit converting into cash: CFO (before tax) / Operating Profit,,0%,-132%,63%,50%,36%,-58%,-30%,52%,16%,19%,-320%","Unnamed: 0,Mar 2014  (S),Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S)
-Debtor Days,0.0,2,1,2,1,3,2,32,26,21,22,40
-Inventory Days,0.0,83,154,144,171,200,207,248,185,173,107,139
+Cash from Operating Activity +,-0.0,-0,-3,2,3,3,-13,-7,8,0,9,-230
+Cash from Investing Activity +,-0.0,-0,-6,-10,-9,-8,-7,-14,-25,-20,-17,-7
+Cash from Financing Activity +,-0.0,-0,11,8,7,5,22,21,15,35,34,201
+Net Cash Flow,-0.0,-0,1,0,1,-1,2,-0,-2,15,26,-37
+Free Cash Flow,-0.0,-0,-9,-8,-4,-3,-15,-21,-17,-20,-7,-238
+CFO/EBITDA  Share of operating profit converting into cash: CFO (before tax) / Operating Profit,,-0%,-132%,63%,50%,36%,-58%,-30%,52%,16%,19%,-320%","Unnamed: 0,Mar 2014  (S),Mar 2015  (S),Mar 2016  (S),Mar 2017  (S),Mar 2018  (S),Mar 2019  (S),Mar 2020  (S),Mar 2021  (S),Mar 2022  (S),Mar 2023  (S),Mar 2024  (S),Mar 2025  (S)
+Debtor Days,-0.0,2,1,2,1,3,2,32,26,21,22,40
+Inventory Days,-0.0,83,154,144,171,200,207,248,185,173,107,139
 Days Payable,,69,98,102,107,122,115,138,97,52,37,25
-Cash Conversion Cycle,0.0,15,57,44,65,81,94,141,114,142,92,154
+Cash Conversion Cycle,-0.0,15,57,44,65,81,94,141,114,142,92,154
 Working Capital Days,9.0,13,6,1,17,29,48,77,89,81,65,136
 ROCE %,,26%,16%,16%,30%,28%,16%,11%,14%,18%,22%,15%","[Compounded Sales Growth]
 10 Years:,%
