@@ -33861,3 +33861,243 @@
 2026-12-16 11:29:11,509 [WARNING] ⚠️ API-level block detected for gemini-2.5-flash.
 2026-12-16 11:29:11,509 [WARNING] 🚨 ALL TOKEN POOLS EXHAUSTED or API QUOTA HIT.
 2026-12-16 11:29:11,509 [INFO] Triggering graceful exit. The pipeline will resume automatically on the next scheduled GitHub run.
+2026-12-17 05:09:51,681 [INFO] Initialized Model Controller. Primary: gemini-2.5-flash-lite
+2026-12-17 05:09:52,160 [INFO] 🔍 Discovered 478 unique stock directories containing transcripts. Beginning master run.
+2026-12-17 05:09:52,161 [INFO] 
+==================================================
+2026-12-17 05:09:52,161 [INFO] 📁 ENTERING DIRECTORY: ScreenerData
+2026-12-17 05:09:52,161 [INFO] ==================================================
+2026-12-17 05:09:52,161 [INFO] ✔️ All documents in ScreenerData are fully processed. Moving on.
+2026-12-17 05:09:52,161 [INFO] 
+==================================================
+2026-12-17 05:09:52,161 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,161 [INFO] ==================================================
+2026-12-17 05:09:52,162 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,162 [INFO] 
+==================================================
+2026-12-17 05:09:52,162 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,162 [INFO] ==================================================
+2026-12-17 05:09:52,162 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,162 [INFO] 
+==================================================
+2026-12-17 05:09:52,162 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,162 [INFO] ==================================================
+2026-12-17 05:09:52,163 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,163 [INFO] 
+==================================================
+2026-12-17 05:09:52,163 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,163 [INFO] ==================================================
+2026-12-17 05:09:52,163 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,163 [INFO] 
+==================================================
+2026-12-17 05:09:52,163 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,163 [INFO] ==================================================
+2026-12-17 05:09:52,164 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,164 [INFO] 
+==================================================
+2026-12-17 05:09:52,164 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,164 [INFO] ==================================================
+2026-12-17 05:09:52,164 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,165 [INFO] 
+==================================================
+2026-12-17 05:09:52,165 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,165 [INFO] ==================================================
+2026-12-17 05:09:52,165 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,165 [INFO] 
+==================================================
+2026-12-17 05:09:52,165 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,165 [INFO] ==================================================
+2026-12-17 05:09:52,165 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,165 [INFO] 
+==================================================
+2026-12-17 05:09:52,165 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,165 [INFO] ==================================================
+2026-12-17 05:09:52,166 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,166 [INFO] 
+==================================================
+2026-12-17 05:09:52,166 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,166 [INFO] ==================================================
+2026-12-17 05:09:52,166 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,166 [INFO] 
+==================================================
+2026-12-17 05:09:52,166 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,166 [INFO] ==================================================
+2026-12-17 05:09:52,167 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,167 [INFO] 
+==================================================
+2026-12-17 05:09:52,167 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,167 [INFO] ==================================================
+2026-12-17 05:09:52,167 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,167 [INFO] 
+==================================================
+2026-12-17 05:09:52,167 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,167 [INFO] ==================================================
+2026-12-17 05:09:52,168 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,168 [INFO] 
+==================================================
+2026-12-17 05:09:52,168 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,168 [INFO] ==================================================
+2026-12-17 05:09:52,168 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,168 [INFO] 
+==================================================
+2026-12-17 05:09:52,168 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,168 [INFO] ==================================================
+2026-12-17 05:09:52,168 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,168 [INFO] 
+==================================================
+2026-12-17 05:09:52,168 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,169 [INFO] ==================================================
+2026-12-17 05:09:52,169 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,169 [INFO] 
+==================================================
+2026-12-17 05:09:52,169 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,169 [INFO] ==================================================
+2026-12-17 05:09:52,169 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,169 [INFO] 
+==================================================
+2026-12-17 05:09:52,169 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,169 [INFO] ==================================================
+2026-12-17 05:09:52,170 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,170 [INFO] 
+==================================================
+2026-12-17 05:09:52,170 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,170 [INFO] ==================================================
+2026-12-17 05:09:52,170 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,170 [INFO] 
+==================================================
+2026-12-17 05:09:52,170 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,170 [INFO] ==================================================
+2026-12-17 05:09:52,171 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,171 [INFO] 
+==================================================
+2026-12-17 05:09:52,171 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,171 [INFO] ==================================================
+2026-12-17 05:09:52,171 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,171 [INFO] 
+==================================================
+2026-12-17 05:09:52,171 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,171 [INFO] ==================================================
+2026-12-17 05:09:52,171 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,171 [INFO] 
+==================================================
+2026-12-17 05:09:52,171 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,171 [INFO] ==================================================
+2026-12-17 05:09:52,172 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,172 [INFO] 
+==================================================
+2026-12-17 05:09:52,172 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,172 [INFO] ==================================================
+2026-12-17 05:09:52,172 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,172 [INFO] 
+==================================================
+2026-12-17 05:09:52,172 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,172 [INFO] ==================================================
+2026-12-17 05:09:52,173 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,173 [INFO] 
+==================================================
+2026-12-17 05:09:52,173 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,173 [INFO] ==================================================
+2026-12-17 05:09:52,173 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,173 [INFO] 
+==================================================
+2026-12-17 05:09:52,173 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,173 [INFO] ==================================================
+2026-12-17 05:09:52,174 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,174 [INFO] 
+==================================================
+2026-12-17 05:09:52,174 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,174 [INFO] ==================================================
+2026-12-17 05:09:52,174 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,174 [INFO] 
+==================================================
+2026-12-17 05:09:52,174 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,174 [INFO] ==================================================
+2026-12-17 05:09:52,175 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,175 [INFO] 
+==================================================
+2026-12-17 05:09:52,175 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,175 [INFO] ==================================================
+2026-12-17 05:09:52,175 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,175 [INFO] 
+==================================================
+2026-12-17 05:09:52,175 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,175 [INFO] ==================================================
+2026-12-17 05:09:52,176 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,176 [INFO] 
+==================================================
+2026-12-17 05:09:52,176 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,176 [INFO] ==================================================
+2026-12-17 05:09:52,176 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,176 [INFO] 
+==================================================
+2026-12-17 05:09:52,176 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,176 [INFO] ==================================================
+2026-12-17 05:09:52,176 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,176 [INFO] 
+==================================================
+2026-12-17 05:09:52,176 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,177 [INFO] ==================================================
+2026-12-17 05:09:52,177 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,177 [INFO] 
+==================================================
+2026-12-17 05:09:52,177 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,177 [INFO] ==================================================
+2026-12-17 05:09:52,178 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,178 [INFO] 
+==================================================
+2026-12-17 05:09:52,178 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,178 [INFO] ==================================================
+2026-12-17 05:09:52,178 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,178 [INFO] 
+==================================================
+2026-12-17 05:09:52,178 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,178 [INFO] ==================================================
+2026-12-17 05:09:52,178 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,178 [INFO] 
+==================================================
+2026-12-17 05:09:52,178 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,178 [INFO] ==================================================
+2026-12-17 05:09:52,179 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,179 [INFO] 
+==================================================
+2026-12-17 05:09:52,179 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,179 [INFO] ==================================================
+2026-12-17 05:09:52,179 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,179 [INFO] 
+==================================================
+2026-12-17 05:09:52,179 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,179 [INFO] ==================================================
+2026-12-17 05:09:52,180 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,180 [INFO] 
+==================================================
+2026-12-17 05:09:52,180 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,180 [INFO] ==================================================
+2026-12-17 05:09:52,180 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,180 [INFO] 
+==================================================
+2026-12-17 05:09:52,180 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,180 [INFO] ==================================================
+2026-12-17 05:09:52,181 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,181 [INFO] 
+==================================================
+2026-12-17 05:09:52,181 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,181 [INFO] ==================================================
+2026-12-17 05:09:52,181 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,181 [INFO] 
+==================================================
+2026-12-17 05:09:52,181 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,181 [INFO] ==================================================
+2026-12-17 05:09:52,181 [INFO] ✔️ All documents in concalls are fully processed. Moving on.
+2026-12-17 05:09:52,181 [INFO] 
+==================================================
+2026-12-17 05:09:52,181 [INFO] 📁 ENTERING DIRECTORY: concalls
+2026-12-17 05:09:52,181 [INFO] ==================================================
+2026-12-17 05:09:52,182 [INFO] Commencing generation for 1 pending files...
+2026-12-17 05:09:52,188 [INFO] Analyzing [ Q4_2026 ]
+2026-12-17 05:09:52,475 [ERROR] 🛑 Rate Limit Hit (ResourceExhausted) on gemini-2.5-flash-lite.
+2026-12-17 05:09:52,475 [WARNING] ⚠️ API-level block detected for gemini-2.5-flash-lite.
+2026-12-17 05:09:52,475 [INFO] 🔄 Dynamic Shift: Switched to fallback model -> gemini-2.5-flash
+2026-12-17 05:09:52,653 [ERROR] 🛑 Rate Limit Hit (ResourceExhausted) on gemini-2.5-flash.
+2026-12-17 05:09:52,654 [WARNING] ⚠️ API-level block detected for gemini-2.5-flash.
+2026-12-17 05:09:52,654 [WARNING] 🚨 ALL TOKEN POOLS EXHAUSTED or API QUOTA HIT.
+2026-12-17 05:09:52,654 [INFO] Triggering graceful exit. The pipeline will resume automatically on the next scheduled GitHub run.
