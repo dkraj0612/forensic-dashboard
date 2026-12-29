@@ -1,0 +1,8 @@
+{
+    "ticker": "IRCTC",
+    "category": "Dividend",
+    "extraction_date": "2026-12-28",
+    "ai_summary": "**Executive Summary**  IRCTC has declared an interim dividend of \u20b96.00 per equity share for the FY 2026-27, with the record date set for January 1, 2027. In compliance with updated regulations, dividend payments will be executed strictly via electronic bank transfer, making the updating of demat and bank details mandatory. A significant material impact is the mandatory deduction of Tax Deducted at Source (TDS), ranging from standard rates up to 20% for non-compliant accounts (such as unlinked PAN/Aadhaar), unless valid tax exemption documents or forms (e.g., Form 121, Form 41) are submitted by the January 1, 2027 deadline.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=844f430d-c488-40e1-9a6b-4a62336eaa1b.pdf",
+    "file_type": "pdf"
+}

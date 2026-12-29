@@ -1,0 +1,63 @@
+# ROLLT - Insider_Trades - Announcement_under_Regulation_30_(LODR)-Change_in_Registered_Office_Address26_Dec-_Approval_and_took
+
+**Extraction Date:** 2026-12-28
+
+**Source URL:** [View Original Document](https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b7cc7e0d-bf6f-4299-ae48-d4c9f43d345b.pdf)
+---
+
+### 🤖 AI Intelligence Summary
+> **Executive Summary**  * **Key Takeaway:** Rollatainers Limited announced the relocation of its registered office from Dharuhera to IMT Manesar, Gurgaon, effective December 26, 2026, following prior shareholder approval via postal ballot. * **Material Impact:** The administrative shift changes the company's official corporate address within the state of Haryana. * **Red Flags:** No red flags or adverse financial impacts were identified in this disclosure.
+---
+
+## Page 1
+
+Ref.No.:RTL/BSE/NSE/2026-27                                                                           Date: 26.12.2026 
+ 
+To, 
+ 
+The Secretary, 
+BSE Limited,  
+Phiroze Jeejeebhoy, Towers Limited,  
+Dalal Street, Mumbai – 400 001, 
+The Secretary, 
+National Stock Exchange Limited,  
+Exchange Plaza,  
+Bandra Kurla Complex,  
+Bandra (E), 
+Mumbai - 400 051, 
+Scrip Code: 502448.     
+Symbol: ROLLT. 
+ 
+Sub: Outcome of Board Meeting held today i.e Saturday, December 26, 2026. 
+ 
+Dear Sir, 
+Pursuant to provisions of Regulation 30 read with Schedule III of the SEBI (Listing Obligations and 
+Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of 
+Rollatainers Limited, at its meeting held today, i.e., December 26, 2026, has inter-alia considered, 
+approved and took note of the shifting of the Registered Office of the Company from Plot No. 73-74, 
+Phase-III, Industrial Area, Dharuhera, District- Rewari, Haryana-123106 to Village Baskusla, 
+Opposite Plot no. 139 D, Sector-7, IMT Manesar, Gurgaon, Manesar, Haryana-122050  with effect 
+from December 26, 2026. 
+The Board was apprised that the approval of the Shareholders of the Company in respect of the 
+aforesaid shifting of the Registered Office was sought on December 13, 2026 through postal ballot. 
+The Board Meeting was commenced at 05:30 P.M. and concluded at 06:00 P.M. 
+ 
+This is for your information and records. 
+ 
+Thanking You, 
+Yours faithfully,  
+ 
+ 
+For Rollatainers Limited 
+ 
+ 
+(Aditi Jain) 
+Company Secretary and Compliance Officer 
+ 
+ 
+Aditi Jain
+Digitally signed by Aditi Jain 
+Date: 2026.12.26 18:11:30 
++05'30'
+
+---

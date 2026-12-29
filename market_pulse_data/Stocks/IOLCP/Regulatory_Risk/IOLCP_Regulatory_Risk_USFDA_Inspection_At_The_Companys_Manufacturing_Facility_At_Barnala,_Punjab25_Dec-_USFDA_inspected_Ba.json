@@ -1,0 +1,8 @@
+{
+    "ticker": "IOLCP",
+    "category": "Regulatory_Risk",
+    "extraction_date": "2026-12-28",
+    "ai_summary": "**Executive Summary:**  * **Key Takeaway:** The USFDA completed an inspection of IOL Chemicals and Pharmaceuticals Limited's manufacturing facility in Barnala, Punjab, resulting in the issuance of a Form 483 containing just a single observation. * **Material Impact:** The observation is classified as procedural and explicitly unrelated to data integrity, indicating a positive regulatory outcome with minimal disruption risk to operations. * **Red Flags:** No significant red flags or critical compliance failures (such as data integrity issues) were identified in the document.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d8f0760f-e1fc-4998-a42b-af918edd5702.pdf",
+    "file_type": "pdf"
+}

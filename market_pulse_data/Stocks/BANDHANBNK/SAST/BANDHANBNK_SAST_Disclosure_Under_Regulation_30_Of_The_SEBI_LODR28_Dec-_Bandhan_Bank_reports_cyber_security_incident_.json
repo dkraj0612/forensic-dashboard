@@ -1,0 +1,8 @@
+{
+    "ticker": "BANDHANBNK",
+    "category": "SAST",
+    "extraction_date": "2026-12-28",
+    "ai_summary": "**Executive Summary:**  * **Key Takeaway:** Bandhan Bank Limited disclosed a cyber security incident detected on December 28, 2026, pursuant to Regulation 30 of the SEBI LODR.  * **Material Impacts:** Preliminary assessments indicate no disruption to operations, business continuity, or banking services (including digital and payment services), which continue to function normally.  * **Red Flags:** A formal red flag relates to the inherent operational risks of a cyber attack, though no data breaches or financial losses have been confirmed pending a detailed ongoing assessment.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6183060e-f74e-4bf0-a4a0-c26fd3cb7084.pdf",
+    "file_type": "pdf"
+}

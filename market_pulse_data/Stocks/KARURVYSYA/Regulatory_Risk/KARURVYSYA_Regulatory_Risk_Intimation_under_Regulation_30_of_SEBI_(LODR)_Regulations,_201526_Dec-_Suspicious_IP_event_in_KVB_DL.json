@@ -1,0 +1,8 @@
+{
+    "ticker": "KARURVYSYA",
+    "category": "Regulatory_Risk",
+    "extraction_date": "2026-12-28",
+    "ai_summary": "**Executive Summary**  * **Key Takeaway:** Karur Vysya Bank reported a cybersecurity incident involving suspicious IP addresses accessing its \"KVB DLite\" mobile banking application, which prompted a temporary suspension of services as a precautionary measure. * **Material Impacts:** The bank stated that the affected IPs were successfully blocked, the application has resumed normal operations, and there is currently no material impact or ongoing suspicious activity detected.  * **Red Flags:** Potential vulnerabilities in the mobile banking infrastructure and the risk of recurring attacks from malicious actors represent notable operational and reputational risks.",
+    "source_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=B07D1D7F-18B3-4519-94CA-43FE17520D36-115056.pdf",
+    "file_type": "pdf"
+}
